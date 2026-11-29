@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-28T20:49:30.230206Z",
+  "last_updated": "2026-11-29T01:55:39.008783Z",
   "items": [
     {
       "id": "sug_aapl",
@@ -8,7 +8,7 @@
       "category": "AZIONI",
       "current_price": 358.54,
       "currency": "USD",
-      "pe_ratio": 39.6,
+      "pe_ratio": 39.9,
       "dist_52w_pct": -0.6,
       "score": 24,
       "score_parts": {
@@ -223,7 +223,7 @@
       "category": "AZIONI",
       "current_price": 628.96,
       "currency": "USD",
-      "pe_ratio": 21.5,
+      "pe_ratio": 20.8,
       "dist_52w_pct": -19.3,
       "score": 44,
       "score_parts": {
@@ -641,9 +641,9 @@
       "sma50_above_200": true,
       "rel_volume": 0.5,
       "backtest": {
-        "n": 30,
-        "win_rate": 60.0,
-        "avg_ret": 3.11
+        "n": 29,
+        "win_rate": 58.6,
+        "avg_ret": 2.9
       }
     },
     {
@@ -782,7 +782,7 @@
       "category": "AZIONI",
       "current_price": 127.24,
       "currency": "USD",
-      "pe_ratio": 22.3,
+      "pe_ratio": 22.6,
       "dist_52w_pct": -0.2,
       "score": 28,
       "score_parts": {
@@ -952,7 +952,7 @@
       "ticker": "BTC-USD",
       "name": "Bitcoin Spot",
       "category": "CRYPTO",
-      "current_price": 59254.17,
+      "current_price": 59177.13,
       "currency": "USD",
       "pe_ratio": null,
       "dist_52w_pct": -39.5,
@@ -964,24 +964,24 @@
         "distanza_52w": 15,
         "valutazione": 5
       },
-      "note": "RSI 1W ipervenduto (28.6) \u2022 sotto SMA200 (-17.4%) \u2022 -39.5% dal massimo 52w",
+      "note": "RSI 1W ipervenduto (28.5) \u2022 sotto SMA200 (-17.5%) \u2022 -39.5% dal massimo 52w",
       "rsi_signals": {
         "1h": {
-          "rsi": 38.1,
+          "rsi": 39.1,
           "status": "Neutro \u26aa"
         },
         "1d": {
-          "rsi": 32.1,
+          "rsi": 31.9,
           "status": "Neutro \u26aa"
         },
         "1wk": {
-          "rsi": 28.6,
+          "rsi": 28.5,
           "status": "Ipervenduto \ud83d\udd35"
         }
       },
-      "sma50": 73776.5,
-      "sma200": 71704.81,
-      "sma200_dist_pct": -17.4,
+      "sma50": 73774.96,
+      "sma200": 71704.43,
+      "sma200_dist_pct": -17.5,
       "sma50_above_200": true,
       "rel_volume": 0.95,
       "backtest": {
@@ -995,10 +995,10 @@
       "ticker": "ETH-USD",
       "name": "Ethereum Spot",
       "category": "CRYPTO",
-      "current_price": 1643.76,
+      "current_price": 1640.17,
       "currency": "USD",
       "pe_ratio": null,
-      "dist_52w_pct": -52.3,
+      "dist_52w_pct": -52.4,
       "score": 40,
       "score_parts": {
         "rsi": 14,
@@ -1007,24 +1007,24 @@
         "distanza_52w": 15,
         "valutazione": 5
       },
-      "note": "RSI 1W ipervenduto (22.9) \u2022 sotto SMA200 (-21.8%) \u2022 -52.3% dal massimo 52w",
+      "note": "RSI 1W ipervenduto (22.8) \u2022 sotto SMA200 (-22.0%) \u2022 -52.4% dal massimo 52w",
       "rsi_signals": {
         "1h": {
-          "rsi": 37.7,
+          "rsi": 38.2,
           "status": "Neutro \u26aa"
         },
         "1d": {
-          "rsi": 37.3,
+          "rsi": 37.1,
           "status": "Neutro \u26aa"
         },
         "1wk": {
-          "rsi": 22.9,
+          "rsi": 22.8,
           "status": "Ipervenduto Estremo \ud83d\udfe2"
         }
       },
-      "sma50": 2134.13,
-      "sma200": 2103.08,
-      "sma200_dist_pct": -21.8,
+      "sma50": 2134.05,
+      "sma200": 2103.06,
+      "sma200_dist_pct": -22.0,
       "sma50_above_200": true,
       "rel_volume": 0.93,
       "backtest": {
@@ -1038,7 +1038,7 @@
       "ticker": "SOL-USD",
       "name": "Solana Spot",
       "category": "CRYPTO",
-      "current_price": 70.41,
+      "current_price": 70.35,
       "currency": "USD",
       "pe_ratio": null,
       "dist_52w_pct": -52.5,
@@ -1053,11 +1053,11 @@
       "note": "sotto SMA200 (-19.7%) \u2022 -52.5% dal massimo 52w",
       "rsi_signals": {
         "1h": {
-          "rsi": 34.4,
+          "rsi": 40.0,
           "status": "Neutro \u26aa"
         },
         "1d": {
-          "rsi": 50.5,
+          "rsi": 50.4,
           "status": "Neutro \u26aa"
         },
         "1wk": {
@@ -1065,7 +1065,7 @@
           "status": "Neutro \u26aa"
         }
       },
-      "sma50": 89.75,
+      "sma50": 89.74,
       "sma200": 87.64,
       "sma200_dist_pct": -19.7,
       "sma50_above_200": true,
@@ -1081,10 +1081,10 @@
       "ticker": "BNB-USD",
       "name": "Binance Coin",
       "category": "CRYPTO",
-      "current_price": 549.7,
+      "current_price": 550.86,
       "currency": "USD",
       "pe_ratio": null,
-      "dist_52w_pct": -42.4,
+      "dist_52w_pct": -42.3,
       "score": 34,
       "score_parts": {
         "rsi": 8,
@@ -1093,24 +1093,24 @@
         "distanza_52w": 15,
         "valutazione": 5
       },
-      "note": "sotto SMA200 (-15.8%) \u2022 -42.4% dal massimo 52w",
+      "note": "sotto SMA200 (-15.6%) \u2022 -42.3% dal massimo 52w",
       "rsi_signals": {
         "1h": {
-          "rsi": 43.7,
+          "rsi": 54.2,
           "status": "Neutro \u26aa"
         },
         "1d": {
-          "rsi": 37.3,
+          "rsi": 37.6,
           "status": "Neutro \u26aa"
         },
         "1wk": {
-          "rsi": 34.0,
+          "rsi": 34.1,
           "status": "Neutro \u26aa"
         }
       },
-      "sma50": 670.27,
+      "sma50": 670.3,
       "sma200": 653.04,
-      "sma200_dist_pct": -15.8,
+      "sma200_dist_pct": -15.6,
       "sma50_above_200": true,
       "rel_volume": 0.83,
       "backtest": {
@@ -1268,7 +1268,7 @@
       "note": "sotto SMA200 (-29.2%) \u2022 -57.2% dal massimo 52w",
       "rsi_signals": {
         "1h": {
-          "rsi": 42.4,
+          "rsi": 42.5,
           "status": "Neutro \u26aa"
         },
         "1d": {
@@ -1298,7 +1298,7 @@
       "category": "AZIONI",
       "current_price": 198.21,
       "currency": "USD",
-      "pe_ratio": 18.0,
+      "pe_ratio": 18.1,
       "dist_52w_pct": -26.3,
       "score": 47,
       "score_parts": {
@@ -2760,7 +2760,7 @@
       "category": "AZIONI",
       "current_price": 1097.81,
       "currency": "USD",
-      "pe_ratio": 52.4,
+      "pe_ratio": 52.9,
       "dist_52w_pct": -2.3,
       "score": 21,
       "score_parts": {
@@ -3362,7 +3362,7 @@
       "category": "AZIONI",
       "current_price": 77.0,
       "currency": "EUR",
-      "pe_ratio": 10.0,
+      "pe_ratio": 10.2,
       "dist_52w_pct": -10.9,
       "score": 40,
       "score_parts": {
@@ -3405,15 +3405,15 @@
       "category": "AZIONI",
       "current_price": 376.65,
       "currency": "EUR",
-      "pe_ratio": 40.7,
+      "pe_ratio": 39.5,
       "dist_52w_pct": -3.6,
-      "score": 23,
+      "score": 26,
       "score_parts": {
         "rsi": 2,
         "trend": 21,
         "volume": 0,
         "distanza_52w": 0,
-        "valutazione": 0
+        "valutazione": 3
       },
       "note": "sopra SMA200 (+15.1%)",
       "rsi_signals": {
@@ -3436,9 +3436,9 @@
       "sma50_above_200": true,
       "rel_volume": 0.66,
       "backtest": {
-        "n": 35,
-        "win_rate": 51.4,
-        "avg_ret": 2.51
+        "n": 36,
+        "win_rate": 50.0,
+        "avg_ret": 2.3
       }
     },
     {
@@ -3448,15 +3448,15 @@
       "category": "AZIONI",
       "current_price": 44.19,
       "currency": "EUR",
-      "pe_ratio": 15.0,
+      "pe_ratio": 14.7,
       "dist_52w_pct": -4.4,
-      "score": 30,
+      "score": 33,
       "score_parts": {
         "rsi": 2,
         "trend": 21,
         "volume": 0,
         "distanza_52w": 0,
-        "valutazione": 7
+        "valutazione": 10
       },
       "note": "RSI 1H ipercomprato (79.1) \u2022 sopra SMA200 (+9.8%)",
       "rsi_signals": {
@@ -3491,7 +3491,7 @@
       "category": "AZIONI",
       "current_price": 52.18,
       "currency": "EUR",
-      "pe_ratio": 23.0,
+      "pe_ratio": 23.9,
       "dist_52w_pct": -21.2,
       "score": 21,
       "score_parts": {
@@ -3737,9 +3737,9 @@
       "sma50_above_200": false,
       "rel_volume": 0.73,
       "backtest": {
-        "n": 30,
-        "win_rate": 66.7,
-        "avg_ret": 2.07
+        "n": 29,
+        "win_rate": 65.5,
+        "avg_ret": 2.12
       }
     },
     {
@@ -3792,7 +3792,7 @@
       "category": "AZIONI",
       "current_price": 13.85,
       "currency": "EUR",
-      "pe_ratio": 11.1,
+      "pe_ratio": 10.8,
       "dist_52w_pct": -20.6,
       "score": 50,
       "score_parts": {
@@ -3835,7 +3835,7 @@
       "category": "AZIONI",
       "current_price": 25.93,
       "currency": "EUR",
-      "pe_ratio": 15.0,
+      "pe_ratio": 15.4,
       "dist_52w_pct": -7.2,
       "score": 33,
       "score_parts": {
@@ -3878,7 +3878,7 @@
       "category": "AZIONI",
       "current_price": 6.81,
       "currency": "EUR",
-      "pe_ratio": 42.6,
+      "pe_ratio": 45.4,
       "dist_52w_pct": -1.4,
       "score": 21,
       "score_parts": {
@@ -3921,7 +3921,7 @@
       "category": "AZIONI",
       "current_price": 25.95,
       "currency": "EUR",
-      "pe_ratio": 16.4,
+      "pe_ratio": 16.1,
       "dist_52w_pct": -11.2,
       "score": 39,
       "score_parts": {
@@ -3997,7 +3997,7 @@
       "backtest": {
         "n": 40,
         "win_rate": 42.5,
-        "avg_ret": -2.93
+        "avg_ret": -2.9
       }
     },
     {
@@ -4050,7 +4050,7 @@
       "category": "AZIONI",
       "current_price": 195.64,
       "currency": "EUR",
-      "pe_ratio": 28.3,
+      "pe_ratio": 28.7,
       "dist_52w_pct": -10.9,
       "score": 42,
       "score_parts": {
@@ -4146,10 +4146,10 @@
         "distanza_52w": 0,
         "valutazione": 7
       },
-      "note": "RSI 1H ipercomprato (73.9) \u2022 sopra SMA200 (+14.3%)",
+      "note": "RSI 1H ipercomprato (73.5) \u2022 sopra SMA200 (+14.3%)",
       "rsi_signals": {
         "1h": {
-          "rsi": 73.9,
+          "rsi": 73.5,
           "status": "Ipercomprato \ud83d\udfe0"
         },
         "1d": {
@@ -4308,7 +4308,7 @@
       "category": "AZIONI",
       "current_price": 1198.0,
       "currency": "EUR",
-      "pe_ratio": 37.3,
+      "pe_ratio": 34.2,
       "dist_52w_pct": -31.2,
       "score": 32,
       "score_parts": {
@@ -4321,7 +4321,7 @@
       "note": "sotto SMA200 (-14.3%) \u2022 -31.2% dal massimo 52w",
       "rsi_signals": {
         "1h": {
-          "rsi": 59.8,
+          "rsi": 59.7,
           "status": "Neutro \u26aa"
         },
         "1d": {
@@ -4351,7 +4351,7 @@
       "category": "AZIONI",
       "current_price": 400.95,
       "currency": "EUR",
-      "pe_ratio": 18.0,
+      "pe_ratio": 18.3,
       "dist_52w_pct": -38.7,
       "score": 27,
       "score_parts": {
@@ -4394,7 +4394,7 @@
       "category": "AZIONI",
       "current_price": 443.8,
       "currency": "EUR",
-      "pe_ratio": 37.8,
+      "pe_ratio": 37.5,
       "dist_52w_pct": -2.6,
       "score": 24,
       "score_parts": {
@@ -4437,7 +4437,7 @@
       "category": "AZIONI",
       "current_price": 78.56,
       "currency": "EUR",
-      "pe_ratio": 8.9,
+      "pe_ratio": 9.1,
       "dist_52w_pct": -8.6,
       "score": 42,
       "score_parts": {
@@ -5803,7 +5803,7 @@
       "backtest": {
         "n": 42,
         "win_rate": 35.7,
-        "avg_ret": -2.09
+        "avg_ret": -2.06
       }
     },
     {
@@ -5955,7 +5955,7 @@
       "note": "sotto SMA200 (-3.0%)",
       "rsi_signals": {
         "1h": {
-          "rsi": 69.2,
+          "rsi": 69.1,
           "status": "Neutro \u26aa"
         },
         "1d": {
@@ -6071,15 +6071,15 @@
       "category": "ETF",
       "current_price": 96.24,
       "currency": "USD",
-      "pe_ratio": 122.8,
+      "pe_ratio": null,
       "dist_52w_pct": -5.1,
-      "score": 7,
+      "score": 12,
       "score_parts": {
         "rsi": 2,
         "trend": 0,
         "volume": 0,
         "distanza_52w": 5,
-        "valutazione": 0
+        "valutazione": 5
       },
       "note": "sotto SMA200 (-0.2%)",
       "rsi_signals": {
@@ -6114,15 +6114,15 @@
       "category": "ETF",
       "current_price": 104.0,
       "currency": "USD",
-      "pe_ratio": 31.4,
+      "pe_ratio": null,
       "dist_52w_pct": -7.1,
-      "score": 10,
+      "score": 12,
       "score_parts": {
         "rsi": 2,
         "trend": 0,
         "volume": 0,
         "distanza_52w": 5,
-        "valutazione": 3
+        "valutazione": 5
       },
       "note": "sotto SMA200 (-1.1%)",
       "rsi_signals": {
@@ -6157,15 +6157,15 @@
       "category": "ETF",
       "current_price": 76.61,
       "currency": "USD",
-      "pe_ratio": 10.5,
+      "pe_ratio": null,
       "dist_52w_pct": -5.7,
-      "score": 23,
+      "score": 18,
       "score_parts": {
         "rsi": 8,
         "trend": 0,
         "volume": 0,
         "distanza_52w": 5,
-        "valutazione": 10
+        "valutazione": 5
       },
       "note": "sotto SMA200 (-1.1%)",
       "rsi_signals": {
@@ -6202,9 +6202,9 @@
       "currency": "USD",
       "pe_ratio": null,
       "dist_52w_pct": -61.0,
-      "score": 31,
+      "score": 28,
       "score_parts": {
-        "rsi": 11,
+        "rsi": 8,
         "trend": 0,
         "volume": 0,
         "distanza_52w": 15,
@@ -6213,7 +6213,7 @@
       "note": "RSI 1W ipervenduto (23.1) \u2022 sotto SMA200 (-23.2%) \u2022 -61.0% dal massimo 52w",
       "rsi_signals": {
         "1h": {
-          "rsi": 37.6,
+          "rsi": 45.5,
           "status": "Neutro \u26aa"
         },
         "1d": {
@@ -6256,15 +6256,15 @@
       "note": "sotto SMA200 (-28.8%) \u2022 -71.0% dal massimo 52w",
       "rsi_signals": {
         "1h": {
-          "rsi": 34.7,
+          "rsi": 35.8,
           "status": "Neutro \u26aa"
         },
         "1d": {
-          "rsi": 46.4,
+          "rsi": 46.6,
           "status": "Neutro \u26aa"
         },
         "1wk": {
-          "rsi": 33.8,
+          "rsi": 33.9,
           "status": "Neutro \u26aa"
         }
       },
@@ -6288,9 +6288,9 @@
       "currency": "USD",
       "pe_ratio": null,
       "dist_52w_pct": -61.6,
-      "score": 31,
+      "score": 28,
       "score_parts": {
-        "rsi": 11,
+        "rsi": 8,
         "trend": 0,
         "volume": 0,
         "distanza_52w": 15,
@@ -6299,11 +6299,11 @@
       "note": "RSI 1W ipervenduto (28.5) \u2022 sotto SMA200 (-25.7%) \u2022 -61.6% dal massimo 52w",
       "rsi_signals": {
         "1h": {
-          "rsi": 33.1,
+          "rsi": 42.7,
           "status": "Neutro \u26aa"
         },
         "1d": {
-          "rsi": 47.6,
+          "rsi": 47.5,
           "status": "Neutro \u26aa"
         },
         "1wk": {
@@ -6327,26 +6327,26 @@
       "ticker": "AVAX-USD",
       "name": "Avalanche",
       "category": "CRYPTO",
-      "current_price": 6.43,
+      "current_price": 6.44,
       "currency": "USD",
       "pe_ratio": null,
-      "dist_52w_pct": -57.0,
-      "score": 40,
+      "dist_52w_pct": -56.9,
+      "score": 38,
       "score_parts": {
-        "rsi": 14,
+        "rsi": 12,
         "trend": 6,
         "volume": 0,
         "distanza_52w": 15,
         "valutazione": 5
       },
-      "note": "RSI 1H ipervenduto (26.0) \u2022 sotto SMA200 (-18.5%) \u2022 -57.0% dal massimo 52w",
+      "note": "sotto SMA200 (-18.4%) \u2022 -56.9% dal massimo 52w",
       "rsi_signals": {
         "1h": {
-          "rsi": 26.0,
-          "status": "Ipervenduto \ud83d\udd35"
+          "rsi": 37.4,
+          "status": "Neutro \u26aa"
         },
         "1d": {
-          "rsi": 34.3,
+          "rsi": 34.6,
           "status": "Neutro \u26aa"
         },
         "1wk": {
@@ -6356,13 +6356,13 @@
       },
       "sma50": 8.39,
       "sma200": 7.89,
-      "sma200_dist_pct": -18.5,
+      "sma200_dist_pct": -18.4,
       "sma50_above_200": true,
       "rel_volume": 0.9,
       "backtest": {
-        "n": 83,
-        "win_rate": 41.0,
-        "avg_ret": -1.67
+        "n": 82,
+        "win_rate": 40.2,
+        "avg_ret": -2.22
       }
     },
     {
@@ -6370,10 +6370,10 @@
       "ticker": "LINK-USD",
       "name": "Chainlink",
       "category": "CRYPTO",
-      "current_price": 9.03,
+      "current_price": 9.02,
       "currency": "USD",
       "pe_ratio": null,
-      "dist_52w_pct": -42.6,
+      "dist_52w_pct": -42.7,
       "score": 33,
       "score_parts": {
         "rsi": 5,
@@ -6382,10 +6382,10 @@
         "distanza_52w": 15,
         "valutazione": 5
       },
-      "note": "sotto SMA200 (-10.1%) \u2022 -42.6% dal massimo 52w",
+      "note": "sotto SMA200 (-10.2%) \u2022 -42.7% dal massimo 52w",
       "rsi_signals": {
         "1h": {
-          "rsi": 31.8,
+          "rsi": 32.8,
           "status": "Neutro \u26aa"
         },
         "1d": {
@@ -6399,7 +6399,7 @@
       },
       "sma50": 10.78,
       "sma200": 10.05,
-      "sma200_dist_pct": -10.1,
+      "sma200_dist_pct": -10.2,
       "sma50_above_200": true,
       "rel_volume": 1.19,
       "backtest": {
@@ -6413,36 +6413,36 @@
       "ticker": "LTC-USD",
       "name": "Litecoin",
       "category": "CRYPTO",
-      "current_price": 43.74,
+      "current_price": 43.93,
       "currency": "USD",
       "pe_ratio": null,
-      "dist_52w_pct": -50.0,
-      "score": 33,
+      "dist_52w_pct": -49.7,
+      "score": 30,
       "score_parts": {
-        "rsi": 5,
+        "rsi": 2,
         "trend": 6,
         "volume": 2,
         "distanza_52w": 15,
         "valutazione": 5
       },
-      "note": "sotto SMA200 (-14.1%) \u2022 -50.0% dal massimo 52w",
+      "note": "sotto SMA200 (-13.7%) \u2022 -49.7% dal massimo 52w",
       "rsi_signals": {
         "1h": {
-          "rsi": 35.9,
+          "rsi": 46.8,
           "status": "Neutro \u26aa"
         },
         "1d": {
-          "rsi": 48.0,
+          "rsi": 48.6,
           "status": "Neutro \u26aa"
         },
         "1wk": {
-          "rsi": 43.4,
+          "rsi": 43.6,
           "status": "Neutro \u26aa"
         }
       },
       "sma50": 52.43,
       "sma200": 50.9,
-      "sma200_dist_pct": -14.1,
+      "sma200_dist_pct": -13.7,
       "sma50_above_200": true,
       "rel_volume": 1.03,
       "backtest": {
@@ -6554,10 +6554,10 @@
         "distanza_52w": 15,
         "valutazione": 5
       },
-      "note": "RSI 1H ipervenduto (15.1) \u2022 sopra SMA200 (+17.6%) \u2022 -55.4% dal massimo 52w",
+      "note": "RSI 1H ipervenduto (15.5) \u2022 sopra SMA200 (+17.6%) \u2022 -55.4% dal massimo 52w",
       "rsi_signals": {
         "1h": {
-          "rsi": 15.1,
+          "rsi": 15.5,
           "status": "Ipervenduto Estremo \ud83d\udfe2"
         },
         "1d": {
@@ -6597,10 +6597,10 @@
         "distanza_52w": 10,
         "valutazione": 5
       },
-      "note": "RSI 1D ipervenduto (29.4) \u2022 RSI 1W ipervenduto (26.1) \u2022 RSI 1H ipercomprato (80.2) \u2022 sotto SMA200 (-11.2%) \u2022 volume 11.6x la media \u2022 -19.2% dal massimo 52w",
+      "note": "RSI 1D ipervenduto (29.4) \u2022 RSI 1W ipervenduto (26.1) \u2022 RSI 1H ipercomprato (80.0) \u2022 sotto SMA200 (-11.2%) \u2022 volume 11.6x la media \u2022 -19.2% dal massimo 52w",
       "rsi_signals": {
         "1h": {
-          "rsi": 80.2,
+          "rsi": 80.0,
           "status": "Ipercomprato Estremo \ud83d\udd34"
         },
         "1d": {
@@ -6784,10 +6784,10 @@
       "buy_price": 2258.22,
       "invested": 100.0,
       "shares": 0.0443,
-      "current_price": 1643.76,
-      "current_value": 72.82,
-      "pnl_pct": -27.18,
-      "pnl_usd": -27.18
+      "current_price": 1640.17,
+      "current_value": 72.66,
+      "pnl_pct": -27.34,
+      "pnl_usd": -27.34
     },
     {
       "id": "trade_sol-usd",
@@ -6797,10 +6797,10 @@
       "buy_price": 96.21,
       "invested": 100.0,
       "shares": 1.0394,
-      "current_price": 70.41,
-      "current_value": 73.18,
-      "pnl_pct": -26.82,
-      "pnl_usd": -26.82
+      "current_price": 70.35,
+      "current_value": 73.12,
+      "pnl_pct": -26.88,
+      "pnl_usd": -26.88
     },
     {
       "id": "trade_bnb-usd",
@@ -6810,10 +6810,10 @@
       "buy_price": 697.6,
       "invested": 100.0,
       "shares": 0.1433,
-      "current_price": 549.7,
-      "current_value": 78.77,
-      "pnl_pct": -21.23,
-      "pnl_usd": -21.23
+      "current_price": 550.86,
+      "current_value": 78.94,
+      "pnl_pct": -21.06,
+      "pnl_usd": -21.06
     },
     {
       "id": "trade_si=f",
@@ -6836,10 +6836,10 @@
       "buy_price": 76955.4,
       "invested": 100.0,
       "shares": 0.0013,
-      "current_price": 59254.17,
-      "current_value": 77.03,
-      "pnl_pct": -22.97,
-      "pnl_usd": -22.97,
+      "current_price": 59177.13,
+      "current_value": 76.93,
+      "pnl_pct": -23.07,
+      "pnl_usd": -23.07,
       "trigger_reason": "RSI 1H (27.7)"
     },
     {
@@ -7536,10 +7536,10 @@
       "buy_price": 8.77,
       "invested": 100.0,
       "shares": 11.4025,
-      "current_price": 6.43,
-      "current_value": 73.32,
-      "pnl_pct": -26.68,
-      "pnl_usd": -26.68,
+      "current_price": 6.44,
+      "current_value": 73.43,
+      "pnl_pct": -26.57,
+      "pnl_usd": -26.57,
       "trigger_reason": "RSI 1D (29.6)"
     },
     {
@@ -7564,10 +7564,10 @@
       "buy_price": 11.38,
       "invested": 100.0,
       "shares": 8.7873,
-      "current_price": 9.03,
-      "current_value": 79.35,
-      "pnl_pct": -20.65,
-      "pnl_usd": -20.65,
+      "current_price": 9.02,
+      "current_value": 79.26,
+      "pnl_pct": -20.74,
+      "pnl_usd": -20.74,
       "trigger_reason": "RSI 1H (29.1)"
     },
     {
@@ -7578,10 +7578,10 @@
       "buy_price": 55.0,
       "invested": 100.0,
       "shares": 1.8182,
-      "current_price": 43.74,
-      "current_value": 79.53,
-      "pnl_pct": -20.47,
-      "pnl_usd": -20.47,
+      "current_price": 43.93,
+      "current_value": 79.87,
+      "pnl_pct": -20.13,
+      "pnl_usd": -20.13,
       "trigger_reason": "RSI 1H (21.4)"
     },
     {
@@ -8975,10 +8975,10 @@
       "buy_price": 2258.22,
       "invested": 100.0,
       "shares": 0.0443,
-      "current_price": 1643.76,
-      "current_value": 72.82,
-      "pnl_pct": -27.18,
-      "pnl_usd": -27.18
+      "current_price": 1640.17,
+      "current_value": 72.66,
+      "pnl_pct": -27.34,
+      "pnl_usd": -27.34
     },
     {
       "id": "dca_sol-usd_20261029205944",
@@ -8988,10 +8988,10 @@
       "buy_price": 96.21,
       "invested": 100.0,
       "shares": 1.0394,
-      "current_price": 70.41,
-      "current_value": 73.18,
-      "pnl_pct": -26.82,
-      "pnl_usd": -26.82
+      "current_price": 70.35,
+      "current_value": 73.12,
+      "pnl_pct": -26.88,
+      "pnl_usd": -26.88
     },
     {
       "id": "dca_bnb-usd_20261029205944",
@@ -9001,10 +9001,10 @@
       "buy_price": 697.6,
       "invested": 100.0,
       "shares": 0.1433,
-      "current_price": 549.7,
-      "current_value": 78.77,
-      "pnl_pct": -21.23,
-      "pnl_usd": -21.23
+      "current_price": 550.86,
+      "current_value": 78.94,
+      "pnl_pct": -21.06,
+      "pnl_usd": -21.06
     },
     {
       "id": "dca_si=f_20261029205946",
@@ -9097,10 +9097,10 @@
       "buy_price": 76955.4,
       "invested": 100.0,
       "shares": 0.0013,
-      "current_price": 59254.17,
-      "current_value": 77.03,
-      "pnl_pct": -22.97,
-      "pnl_usd": -22.97,
+      "current_price": 59177.13,
+      "current_value": 76.93,
+      "pnl_pct": -23.07,
+      "pnl_usd": -23.07,
       "trigger_reason": "RSI 1H (27.7)"
     },
     {
@@ -9111,10 +9111,10 @@
       "buy_price": 2210.29,
       "invested": 100.0,
       "shares": 0.0452,
-      "current_price": 1643.76,
-      "current_value": 74.3,
-      "pnl_pct": -25.7,
-      "pnl_usd": -25.7,
+      "current_price": 1640.17,
+      "current_value": 74.14,
+      "pnl_pct": -25.86,
+      "pnl_usd": -25.86,
       "trigger_reason": "RSI 1D (24.7)"
     },
     {
@@ -9125,10 +9125,10 @@
       "buy_price": 93.73,
       "invested": 100.0,
       "shares": 1.0669,
-      "current_price": 70.41,
-      "current_value": 75.12,
-      "pnl_pct": -24.88,
-      "pnl_usd": -24.88,
+      "current_price": 70.35,
+      "current_value": 75.06,
+      "pnl_pct": -24.94,
+      "pnl_usd": -24.94,
       "trigger_reason": "RSI 1D (23.2)"
     },
     {
@@ -9139,10 +9139,10 @@
       "buy_price": 689.64,
       "invested": 100.0,
       "shares": 0.145,
-      "current_price": 549.7,
-      "current_value": 79.71,
-      "pnl_pct": -20.29,
-      "pnl_usd": -20.29,
+      "current_price": 550.86,
+      "current_value": 79.87,
+      "pnl_pct": -20.13,
+      "pnl_usd": -20.13,
       "trigger_reason": "RSI 1H (20.9)"
     },
     {
@@ -9405,10 +9405,10 @@
       "buy_price": 2246.66,
       "invested": 100.0,
       "shares": 0.0445,
-      "current_price": 1643.76,
-      "current_value": 73.15,
-      "pnl_pct": -26.85,
-      "pnl_usd": -26.85,
+      "current_price": 1640.17,
+      "current_value": 72.99,
+      "pnl_pct": -27.01,
+      "pnl_usd": -27.01,
       "trigger_reason": "RSI 1D (28.2)"
     },
     {
@@ -9447,10 +9447,10 @@
       "buy_price": 96.33,
       "invested": 100.0,
       "shares": 1.0381,
-      "current_price": 70.41,
-      "current_value": 73.09,
-      "pnl_pct": -26.91,
-      "pnl_usd": -26.91,
+      "current_price": 70.35,
+      "current_value": 73.03,
+      "pnl_pct": -26.97,
+      "pnl_usd": -26.97,
       "trigger_reason": "RSI 1D (29.8)"
     },
     {
@@ -9601,10 +9601,10 @@
       "buy_price": 95.46,
       "invested": 100.0,
       "shares": 1.0476,
-      "current_price": 70.41,
-      "current_value": 73.76,
-      "pnl_pct": -26.24,
-      "pnl_usd": -26.24,
+      "current_price": 70.35,
+      "current_value": 73.7,
+      "pnl_pct": -26.3,
+      "pnl_usd": -26.3,
       "trigger_reason": "RSI 1D (29.7)"
     },
     {
@@ -10231,10 +10231,10 @@
       "buy_price": 8.77,
       "invested": 100.0,
       "shares": 11.4025,
-      "current_price": 6.43,
-      "current_value": 73.32,
-      "pnl_pct": -26.68,
-      "pnl_usd": -26.68,
+      "current_price": 6.44,
+      "current_value": 73.43,
+      "pnl_pct": -26.57,
+      "pnl_usd": -26.57,
       "trigger_reason": "RSI 1D (29.6)"
     },
     {
@@ -10259,10 +10259,10 @@
       "buy_price": 11.38,
       "invested": 100.0,
       "shares": 8.7873,
-      "current_price": 9.03,
-      "current_value": 79.35,
-      "pnl_pct": -20.65,
-      "pnl_usd": -20.65,
+      "current_price": 9.02,
+      "current_value": 79.26,
+      "pnl_pct": -20.74,
+      "pnl_usd": -20.74,
       "trigger_reason": "RSI 1H (29.1)"
     },
     {
@@ -10273,10 +10273,10 @@
       "buy_price": 55.0,
       "invested": 100.0,
       "shares": 1.8182,
-      "current_price": 43.74,
-      "current_value": 79.53,
-      "pnl_pct": -20.47,
-      "pnl_usd": -20.47,
+      "current_price": 43.93,
+      "current_value": 79.87,
+      "pnl_pct": -20.13,
+      "pnl_usd": -20.13,
       "trigger_reason": "RSI 1H (21.4)"
     },
     {
@@ -10287,10 +10287,10 @@
       "buy_price": 2252.9,
       "invested": 100.0,
       "shares": 0.0444,
-      "current_price": 1643.76,
-      "current_value": 72.98,
-      "pnl_pct": -27.02,
-      "pnl_usd": -27.02,
+      "current_price": 1640.17,
+      "current_value": 72.82,
+      "pnl_pct": -27.18,
+      "pnl_usd": -27.18,
       "trigger_reason": "RSI 1D (29.8)"
     },
     {
@@ -10301,10 +10301,10 @@
       "buy_price": 703.97,
       "invested": 100.0,
       "shares": 0.1421,
-      "current_price": 549.7,
-      "current_value": 78.11,
-      "pnl_pct": -21.89,
-      "pnl_usd": -21.89,
+      "current_price": 550.86,
+      "current_value": 78.28,
+      "pnl_pct": -21.72,
+      "pnl_usd": -21.72,
       "trigger_reason": "RSI 1H (26.9)"
     },
     {
@@ -10469,10 +10469,10 @@
       "buy_price": 94.06,
       "invested": 100.0,
       "shares": 1.0632,
-      "current_price": 70.41,
-      "current_value": 74.86,
-      "pnl_pct": -25.14,
-      "pnl_usd": -25.14,
+      "current_price": 70.35,
+      "current_value": 74.8,
+      "pnl_pct": -25.2,
+      "pnl_usd": -25.2,
       "trigger_reason": "RSI 1D (25.2)"
     },
     {
@@ -11113,10 +11113,10 @@
       "buy_price": 8.65,
       "invested": 100.0,
       "shares": 11.5607,
-      "current_price": 6.43,
-      "current_value": 74.34,
-      "pnl_pct": -25.66,
-      "pnl_usd": -25.66,
+      "current_price": 6.44,
+      "current_value": 74.45,
+      "pnl_pct": -25.55,
+      "pnl_usd": -25.55,
       "trigger_reason": "RSI 1D (26.2)"
     },
     {
@@ -11127,10 +11127,10 @@
       "buy_price": 11.29,
       "invested": 100.0,
       "shares": 8.8574,
-      "current_price": 9.03,
-      "current_value": 79.98,
-      "pnl_pct": -20.02,
-      "pnl_usd": -20.02,
+      "current_price": 9.02,
+      "current_value": 79.89,
+      "pnl_pct": -20.11,
+      "pnl_usd": -20.11,
       "trigger_reason": "RSI 1H (13.3)"
     },
     {
@@ -11393,10 +11393,10 @@
       "buy_price": 77593.39,
       "invested": 100.0,
       "shares": 0.0013,
-      "current_price": 59254.17,
-      "current_value": 77.03,
-      "pnl_pct": -22.97,
-      "pnl_usd": -22.97,
+      "current_price": 59177.13,
+      "current_value": 76.93,
+      "pnl_pct": -23.07,
+      "pnl_usd": -23.07,
       "trigger_reason": "RSI 1H (28.0)"
     },
     {
@@ -11407,10 +11407,10 @@
       "buy_price": 702.35,
       "invested": 100.0,
       "shares": 0.1424,
-      "current_price": 549.7,
-      "current_value": 78.28,
-      "pnl_pct": -21.72,
-      "pnl_usd": -21.72,
+      "current_price": 550.86,
+      "current_value": 78.44,
+      "pnl_pct": -21.56,
+      "pnl_usd": -21.56,
       "trigger_reason": "RSI 1H (25.4)"
     },
     {
@@ -11477,10 +11477,10 @@
       "buy_price": 54.6,
       "invested": 100.0,
       "shares": 1.8315,
-      "current_price": 43.74,
-      "current_value": 80.11,
-      "pnl_pct": -19.89,
-      "pnl_usd": -19.89,
+      "current_price": 43.93,
+      "current_value": 80.46,
+      "pnl_pct": -19.54,
+      "pnl_usd": -19.54,
       "trigger_reason": "RSI 1H (25.1)"
     },
     {
@@ -11505,10 +11505,10 @@
       "buy_price": 2249.7,
       "invested": 100.0,
       "shares": 0.0445,
-      "current_price": 1643.76,
-      "current_value": 73.15,
-      "pnl_pct": -26.85,
-      "pnl_usd": -26.85,
+      "current_price": 1640.17,
+      "current_value": 72.99,
+      "pnl_pct": -27.01,
+      "pnl_usd": -27.01,
       "trigger_reason": "RSI 1H (19.1)"
     },
     {
@@ -11715,10 +11715,10 @@
       "buy_price": 2254.75,
       "invested": 100.0,
       "shares": 0.0444,
-      "current_price": 1643.76,
-      "current_value": 72.98,
-      "pnl_pct": -27.02,
-      "pnl_usd": -27.02,
+      "current_price": 1640.17,
+      "current_value": 72.82,
+      "pnl_pct": -27.18,
+      "pnl_usd": -27.18,
       "trigger_reason": "RSI 1H (26.9)"
     },
     {
@@ -11729,10 +11729,10 @@
       "buy_price": 92.27,
       "invested": 100.0,
       "shares": 1.0838,
-      "current_price": 70.41,
-      "current_value": 76.31,
-      "pnl_pct": -23.69,
-      "pnl_usd": -23.69,
+      "current_price": 70.35,
+      "current_value": 76.25,
+      "pnl_pct": -23.75,
+      "pnl_usd": -23.75,
       "trigger_reason": "RSI 1D (19.8)"
     },
     {
@@ -12275,10 +12275,10 @@
       "buy_price": 8.4,
       "invested": 100.0,
       "shares": 11.9048,
-      "current_price": 6.43,
-      "current_value": 76.55,
-      "pnl_pct": -23.45,
-      "pnl_usd": -23.45,
+      "current_price": 6.44,
+      "current_value": 76.67,
+      "pnl_pct": -23.33,
+      "pnl_usd": -23.33,
       "trigger_reason": "RSI 1D (25.9)"
     },
     {
@@ -12289,10 +12289,10 @@
       "buy_price": 53.85,
       "invested": 100.0,
       "shares": 1.857,
-      "current_price": 43.74,
-      "current_value": 81.23,
-      "pnl_pct": -18.77,
-      "pnl_usd": -18.77,
+      "current_price": 43.93,
+      "current_value": 81.58,
+      "pnl_pct": -18.42,
+      "pnl_usd": -18.42,
       "trigger_reason": "RSI 1H (28.7)"
     },
     {
@@ -12401,10 +12401,10 @@
       "buy_price": 76787.3,
       "invested": 100.0,
       "shares": 0.0013,
-      "current_price": 59254.17,
-      "current_value": 77.03,
-      "pnl_pct": -22.97,
-      "pnl_usd": -22.97,
+      "current_price": 59177.13,
+      "current_value": 76.93,
+      "pnl_pct": -23.07,
+      "pnl_usd": -23.07,
       "trigger_reason": "RSI 1H (26.1)"
     },
     {
@@ -12415,10 +12415,10 @@
       "buy_price": 695.99,
       "invested": 100.0,
       "shares": 0.1437,
-      "current_price": 549.7,
-      "current_value": 78.99,
-      "pnl_pct": -21.01,
-      "pnl_usd": -21.01,
+      "current_price": 550.86,
+      "current_value": 79.16,
+      "pnl_pct": -20.84,
+      "pnl_usd": -20.84,
       "trigger_reason": "RSI 1H (29.5)"
     },
     {
@@ -12891,10 +12891,10 @@
       "buy_price": 76946.12,
       "invested": 100.0,
       "shares": 0.0013,
-      "current_price": 59254.17,
-      "current_value": 77.03,
-      "pnl_pct": -22.97,
-      "pnl_usd": -22.97,
+      "current_price": 59177.13,
+      "current_value": 76.93,
+      "pnl_pct": -23.07,
+      "pnl_usd": -23.07,
       "trigger_reason": "RSI 1D (27.5)"
     },
     {
@@ -12905,10 +12905,10 @@
       "buy_price": 2265.29,
       "invested": 100.0,
       "shares": 0.0441,
-      "current_price": 1643.76,
-      "current_value": 72.49,
-      "pnl_pct": -27.51,
-      "pnl_usd": -27.51,
+      "current_price": 1640.17,
+      "current_value": 72.33,
+      "pnl_pct": -27.67,
+      "pnl_usd": -27.67,
       "trigger_reason": "RSI 1D (27.4)"
     },
     {
@@ -12919,10 +12919,10 @@
       "buy_price": 92.15,
       "invested": 100.0,
       "shares": 1.0852,
-      "current_price": 70.41,
-      "current_value": 76.41,
-      "pnl_pct": -23.59,
-      "pnl_usd": -23.59,
+      "current_price": 70.35,
+      "current_value": 76.34,
+      "pnl_pct": -23.66,
+      "pnl_usd": -23.66,
       "trigger_reason": "RSI 1D (14.7)"
     },
     {
@@ -13269,10 +13269,10 @@
       "buy_price": 8.43,
       "invested": 100.0,
       "shares": 11.8624,
-      "current_price": 6.43,
-      "current_value": 76.28,
-      "pnl_pct": -23.72,
-      "pnl_usd": -23.72,
+      "current_price": 6.44,
+      "current_value": 76.39,
+      "pnl_pct": -23.61,
+      "pnl_usd": -23.61,
       "trigger_reason": "RSI 1D (22.8)"
     },
     {
@@ -13283,10 +13283,10 @@
       "buy_price": 53.66,
       "invested": 100.0,
       "shares": 1.8636,
-      "current_price": 43.74,
-      "current_value": 81.51,
-      "pnl_pct": -18.49,
-      "pnl_usd": -18.49,
+      "current_price": 43.93,
+      "current_value": 81.87,
+      "pnl_pct": -18.13,
+      "pnl_usd": -18.13,
       "trigger_reason": "RSI 1D (23.6)"
     },
     {
@@ -13381,10 +13381,10 @@
       "buy_price": 10.78,
       "invested": 100.0,
       "shares": 9.2764,
-      "current_price": 9.03,
-      "current_value": 83.77,
-      "pnl_pct": -16.23,
-      "pnl_usd": -16.23,
+      "current_price": 9.02,
+      "current_value": 83.67,
+      "pnl_pct": -16.33,
+      "pnl_usd": -16.33,
       "trigger_reason": "RSI 1H (21.0)"
     },
     {
@@ -13717,10 +13717,10 @@
       "buy_price": 96.11,
       "invested": 100.0,
       "shares": 1.0405,
-      "current_price": 70.41,
-      "current_value": 73.26,
-      "pnl_pct": -26.74,
-      "pnl_usd": -26.74,
+      "current_price": 70.35,
+      "current_value": 73.2,
+      "pnl_pct": -26.8,
+      "pnl_usd": -26.8,
       "trigger_reason": "RSI 1D (27.5)"
     },
     {
@@ -14067,10 +14067,10 @@
       "buy_price": 79537.59,
       "invested": 100.0,
       "shares": 0.0013,
-      "current_price": 59254.17,
-      "current_value": 77.03,
-      "pnl_pct": -22.97,
-      "pnl_usd": -22.97,
+      "current_price": 59177.13,
+      "current_value": 76.93,
+      "pnl_pct": -23.07,
+      "pnl_usd": -23.07,
       "trigger_reason": "RSI 1H (27.7)"
     },
     {
@@ -14081,10 +14081,10 @@
       "buy_price": 2389.74,
       "invested": 100.0,
       "shares": 0.0418,
-      "current_price": 1643.76,
-      "current_value": 68.71,
-      "pnl_pct": -31.29,
-      "pnl_usd": -31.29,
+      "current_price": 1640.17,
+      "current_value": 68.56,
+      "pnl_pct": -31.44,
+      "pnl_usd": -31.44,
       "trigger_reason": "RSI 1H (27.7)"
     },
     {
@@ -14095,10 +14095,10 @@
       "buy_price": 709.76,
       "invested": 100.0,
       "shares": 0.1409,
-      "current_price": 549.7,
-      "current_value": 77.45,
-      "pnl_pct": -22.55,
-      "pnl_usd": -22.55,
+      "current_price": 550.86,
+      "current_value": 77.62,
+      "pnl_pct": -22.38,
+      "pnl_usd": -22.38,
       "trigger_reason": "RSI 1H (24.9)"
     },
     {
@@ -14109,10 +14109,10 @@
       "buy_price": 55.29,
       "invested": 100.0,
       "shares": 1.8086,
-      "current_price": 43.74,
-      "current_value": 79.11,
-      "pnl_pct": -20.89,
-      "pnl_usd": -20.89,
+      "current_price": 43.93,
+      "current_value": 79.45,
+      "pnl_pct": -20.55,
+      "pnl_usd": -20.55,
       "trigger_reason": "RSI 1H (29.5)"
     },
     {
@@ -14445,10 +14445,10 @@
       "buy_price": 8.17,
       "invested": 100.0,
       "shares": 12.2399,
-      "current_price": 6.43,
-      "current_value": 78.7,
-      "pnl_pct": -21.3,
-      "pnl_usd": -21.3,
+      "current_price": 6.44,
+      "current_value": 78.82,
+      "pnl_pct": -21.18,
+      "pnl_usd": -21.18,
       "trigger_reason": "RSI 1H (21.7)"
     },
     {
@@ -14459,10 +14459,10 @@
       "buy_price": 10.69,
       "invested": 100.0,
       "shares": 9.3545,
-      "current_price": 9.03,
-      "current_value": 84.47,
-      "pnl_pct": -15.53,
-      "pnl_usd": -15.53,
+      "current_price": 9.02,
+      "current_value": 84.38,
+      "pnl_pct": -15.62,
+      "pnl_usd": -15.62,
       "trigger_reason": "RSI 1H (20.4)"
     },
     {
@@ -14627,10 +14627,10 @@
       "buy_price": 76194.8,
       "invested": 100.0,
       "shares": 0.0013,
-      "current_price": 59254.17,
-      "current_value": 77.03,
-      "pnl_pct": -22.97,
-      "pnl_usd": -22.97,
+      "current_price": 59177.13,
+      "current_value": 76.93,
+      "pnl_pct": -23.07,
+      "pnl_usd": -23.07,
       "trigger_reason": "RSI 1H (20.4)"
     },
     {
@@ -14641,10 +14641,10 @@
       "buy_price": 2241.58,
       "invested": 100.0,
       "shares": 0.0446,
-      "current_price": 1643.76,
-      "current_value": 73.31,
-      "pnl_pct": -26.69,
-      "pnl_usd": -26.69,
+      "current_price": 1640.17,
+      "current_value": 73.15,
+      "pnl_pct": -26.85,
+      "pnl_usd": -26.85,
       "trigger_reason": "RSI 1H (16.0)"
     },
     {
@@ -14655,10 +14655,10 @@
       "buy_price": 90.16,
       "invested": 100.0,
       "shares": 1.1091,
-      "current_price": 70.41,
-      "current_value": 78.09,
-      "pnl_pct": -21.91,
-      "pnl_usd": -21.91,
+      "current_price": 70.35,
+      "current_value": 78.03,
+      "pnl_pct": -21.97,
+      "pnl_usd": -21.97,
       "trigger_reason": "RSI 1D (23.5)"
     },
     {
@@ -14669,10 +14669,10 @@
       "buy_price": 693.56,
       "invested": 100.0,
       "shares": 0.1442,
-      "current_price": 549.7,
-      "current_value": 79.27,
-      "pnl_pct": -20.73,
-      "pnl_usd": -20.73,
+      "current_price": 550.86,
+      "current_value": 79.43,
+      "pnl_pct": -20.57,
+      "pnl_usd": -20.57,
       "trigger_reason": "RSI 1H (27.1)"
     },
     {
@@ -15201,10 +15201,10 @@
       "buy_price": 10.85,
       "invested": 100.0,
       "shares": 9.2166,
-      "current_price": 9.03,
-      "current_value": 83.23,
-      "pnl_pct": -16.77,
-      "pnl_usd": -16.77,
+      "current_price": 9.02,
+      "current_value": 83.13,
+      "pnl_pct": -16.87,
+      "pnl_usd": -16.87,
       "trigger_reason": "RSI 1H (27.1)"
     },
     {
@@ -15215,10 +15215,10 @@
       "buy_price": 52.36,
       "invested": 100.0,
       "shares": 1.9099,
-      "current_price": 43.74,
-      "current_value": 83.54,
-      "pnl_pct": -16.46,
-      "pnl_usd": -16.46,
+      "current_price": 43.93,
+      "current_value": 83.9,
+      "pnl_pct": -16.1,
+      "pnl_usd": -16.1,
       "trigger_reason": "RSI 1H (21.8)"
     },
     {
@@ -15229,10 +15229,10 @@
       "buy_price": 8.27,
       "invested": 100.0,
       "shares": 12.0919,
-      "current_price": 6.43,
-      "current_value": 77.75,
-      "pnl_pct": -22.25,
-      "pnl_usd": -22.25,
+      "current_price": 6.44,
+      "current_value": 77.87,
+      "pnl_pct": -22.13,
+      "pnl_usd": -22.13,
       "trigger_reason": "RSI 1H (29.5)"
     },
     {
@@ -16335,10 +16335,10 @@
       "buy_price": 90.07,
       "invested": 100.0,
       "shares": 1.1102,
-      "current_price": 70.41,
-      "current_value": 78.17,
-      "pnl_pct": -21.83,
-      "pnl_usd": -21.83,
+      "current_price": 70.35,
+      "current_value": 78.1,
+      "pnl_pct": -21.9,
+      "pnl_usd": -21.9,
       "trigger_reason": "RSI 1D (25.9)"
     },
     {
@@ -17287,10 +17287,10 @@
       "buy_price": 52.31,
       "invested": 100.0,
       "shares": 1.9117,
-      "current_price": 43.74,
-      "current_value": 83.62,
-      "pnl_pct": -16.38,
-      "pnl_usd": -16.38,
+      "current_price": 43.93,
+      "current_value": 83.98,
+      "pnl_pct": -16.02,
+      "pnl_usd": -16.02,
       "trigger_reason": "RSI 1H (27.3)"
     },
     {
@@ -17301,10 +17301,10 @@
       "buy_price": 8.18,
       "invested": 100.0,
       "shares": 12.2249,
-      "current_price": 6.43,
-      "current_value": 78.61,
-      "pnl_pct": -21.39,
-      "pnl_usd": -21.39,
+      "current_price": 6.44,
+      "current_value": 78.73,
+      "pnl_pct": -21.27,
+      "pnl_usd": -21.27,
       "trigger_reason": "RSI 1H (28.7)"
     },
     {
@@ -17315,10 +17315,10 @@
       "buy_price": 75503.5,
       "invested": 100.0,
       "shares": 0.0013,
-      "current_price": 59254.17,
-      "current_value": 77.03,
-      "pnl_pct": -22.97,
-      "pnl_usd": -22.97,
+      "current_price": 59177.13,
+      "current_value": 76.93,
+      "pnl_pct": -23.07,
+      "pnl_usd": -23.07,
       "trigger_reason": "RSI 1H (25.4)"
     },
     {
@@ -17329,10 +17329,10 @@
       "buy_price": 2222.98,
       "invested": 100.0,
       "shares": 0.045,
-      "current_price": 1643.76,
-      "current_value": 73.97,
-      "pnl_pct": -26.03,
-      "pnl_usd": -26.03,
+      "current_price": 1640.17,
+      "current_value": 73.81,
+      "pnl_pct": -26.19,
+      "pnl_usd": -26.19,
       "trigger_reason": "RSI 1H (29.5)"
     },
     {
@@ -17539,10 +17539,10 @@
       "buy_price": 89.26,
       "invested": 100.0,
       "shares": 1.1203,
-      "current_price": 70.41,
-      "current_value": 78.88,
-      "pnl_pct": -21.12,
-      "pnl_usd": -21.12,
+      "current_price": 70.35,
+      "current_value": 78.81,
+      "pnl_pct": -21.19,
+      "pnl_usd": -21.19,
       "trigger_reason": "RSI 1D (25.6)"
     },
     {
@@ -18421,10 +18421,10 @@
       "buy_price": 51.35,
       "invested": 100.0,
       "shares": 1.9474,
-      "current_price": 43.74,
-      "current_value": 85.18,
-      "pnl_pct": -14.82,
-      "pnl_usd": -14.82,
+      "current_price": 43.93,
+      "current_value": 85.55,
+      "pnl_pct": -14.45,
+      "pnl_usd": -14.45,
       "trigger_reason": "RSI 1H (28.8)"
     },
     {
@@ -18449,10 +18449,10 @@
       "buy_price": 74370.7,
       "invested": 100.0,
       "shares": 0.0013,
-      "current_price": 59254.17,
-      "current_value": 77.03,
-      "pnl_pct": -22.97,
-      "pnl_usd": -22.97,
+      "current_price": 59177.13,
+      "current_value": 76.93,
+      "pnl_pct": -23.07,
+      "pnl_usd": -23.07,
       "trigger_reason": "RSI 1H (25.8)"
     },
     {
@@ -18463,10 +18463,10 @@
       "buy_price": 2125.45,
       "invested": 100.0,
       "shares": 0.047,
-      "current_price": 1643.76,
-      "current_value": 77.26,
-      "pnl_pct": -22.74,
-      "pnl_usd": -22.74,
+      "current_price": 1640.17,
+      "current_value": 77.09,
+      "pnl_pct": -22.91,
+      "pnl_usd": -22.91,
       "trigger_reason": "RSI 1H (11.4)"
     },
     {
@@ -18477,10 +18477,10 @@
       "buy_price": 682.36,
       "invested": 100.0,
       "shares": 0.1466,
-      "current_price": 549.7,
-      "current_value": 80.59,
-      "pnl_pct": -19.41,
-      "pnl_usd": -19.41,
+      "current_price": 550.86,
+      "current_value": 80.76,
+      "pnl_pct": -19.24,
+      "pnl_usd": -19.24,
       "trigger_reason": "RSI 1H (26.2)"
     },
     {
@@ -18505,10 +18505,10 @@
       "buy_price": 7.89,
       "invested": 100.0,
       "shares": 12.6743,
-      "current_price": 6.43,
-      "current_value": 81.5,
-      "pnl_pct": -18.5,
-      "pnl_usd": -18.5,
+      "current_price": 6.44,
+      "current_value": 81.62,
+      "pnl_pct": -18.38,
+      "pnl_usd": -18.38,
       "trigger_reason": "RSI 1H (28.4)"
     },
     {
@@ -18519,10 +18519,10 @@
       "buy_price": 10.29,
       "invested": 100.0,
       "shares": 9.7182,
-      "current_price": 9.03,
-      "current_value": 87.76,
-      "pnl_pct": -12.24,
-      "pnl_usd": -12.24,
+      "current_price": 9.02,
+      "current_value": 87.66,
+      "pnl_pct": -12.34,
+      "pnl_usd": -12.34,
       "trigger_reason": "RSI 1H (26.8)"
     },
     {
@@ -18729,10 +18729,10 @@
       "buy_price": 75033.05,
       "invested": 100.0,
       "shares": 0.0013,
-      "current_price": 59254.17,
-      "current_value": 77.03,
-      "pnl_pct": -22.97,
-      "pnl_usd": -22.97,
+      "current_price": 59177.13,
+      "current_value": 76.93,
+      "pnl_pct": -23.07,
+      "pnl_usd": -23.07,
       "trigger_reason": "RSI 1H (25.9)"
     },
     {
@@ -18743,10 +18743,10 @@
       "buy_price": 2140.2,
       "invested": 100.0,
       "shares": 0.0467,
-      "current_price": 1643.76,
-      "current_value": 76.76,
-      "pnl_pct": -23.24,
-      "pnl_usd": -23.24,
+      "current_price": 1640.17,
+      "current_value": 76.6,
+      "pnl_pct": -23.4,
+      "pnl_usd": -23.4,
       "trigger_reason": "RSI 1H (12.5)"
     },
     {
@@ -18757,10 +18757,10 @@
       "buy_price": 87.29,
       "invested": 100.0,
       "shares": 1.1456,
-      "current_price": 70.41,
-      "current_value": 80.66,
-      "pnl_pct": -19.34,
-      "pnl_usd": -19.34,
+      "current_price": 70.35,
+      "current_value": 80.59,
+      "pnl_pct": -19.41,
+      "pnl_usd": -19.41,
       "trigger_reason": "RSI 1D (24.7)"
     },
     {
@@ -18771,10 +18771,10 @@
       "buy_price": 687.43,
       "invested": 100.0,
       "shares": 0.1455,
-      "current_price": 549.7,
-      "current_value": 79.98,
-      "pnl_pct": -20.02,
-      "pnl_usd": -20.02,
+      "current_price": 550.86,
+      "current_value": 80.15,
+      "pnl_pct": -19.85,
+      "pnl_usd": -19.85,
       "trigger_reason": "RSI 1H (25.3)"
     },
     {
@@ -19667,10 +19667,10 @@
       "buy_price": 50.65,
       "invested": 100.0,
       "shares": 1.9743,
-      "current_price": 43.74,
-      "current_value": 86.36,
-      "pnl_pct": -13.64,
-      "pnl_usd": -13.64,
+      "current_price": 43.93,
+      "current_value": 86.73,
+      "pnl_pct": -13.27,
+      "pnl_usd": -13.27,
       "trigger_reason": "RSI 1H (26.4)"
     },
     {
@@ -20031,10 +20031,10 @@
       "buy_price": 86.28,
       "invested": 100.0,
       "shares": 1.159,
-      "current_price": 70.41,
-      "current_value": 81.61,
-      "pnl_pct": -18.39,
-      "pnl_usd": -18.39,
+      "current_price": 70.35,
+      "current_value": 81.54,
+      "pnl_pct": -18.46,
+      "pnl_usd": -18.46,
       "trigger_reason": "RSI 1D (24.4)"
     },
     {
@@ -20563,10 +20563,10 @@
       "buy_price": 8.6,
       "invested": 100.0,
       "shares": 11.6279,
-      "current_price": 6.43,
-      "current_value": 74.77,
-      "pnl_pct": -25.23,
-      "pnl_usd": -25.23,
+      "current_price": 6.44,
+      "current_value": 74.88,
+      "pnl_pct": -25.12,
+      "pnl_usd": -25.12,
       "trigger_reason": "RSI 1H (23.7)"
     },
     {
@@ -20605,10 +20605,10 @@
       "buy_price": 2098.64,
       "invested": 100.0,
       "shares": 0.0476,
-      "current_price": 1643.76,
-      "current_value": 78.24,
-      "pnl_pct": -21.76,
-      "pnl_usd": -21.76,
+      "current_price": 1640.17,
+      "current_value": 78.07,
+      "pnl_pct": -21.93,
+      "pnl_usd": -21.93,
       "trigger_reason": "RSI 1H (29.7)"
     },
     {
@@ -20647,10 +20647,10 @@
       "buy_price": 10.42,
       "invested": 100.0,
       "shares": 9.5969,
-      "current_price": 9.03,
-      "current_value": 86.66,
-      "pnl_pct": -13.34,
-      "pnl_usd": -13.34,
+      "current_price": 9.02,
+      "current_value": 86.56,
+      "pnl_pct": -13.44,
+      "pnl_usd": -13.44,
       "trigger_reason": "RSI 1H (26.4)"
     },
     {
@@ -20689,10 +20689,10 @@
       "buy_price": 74235.49,
       "invested": 100.0,
       "shares": 0.0013,
-      "current_price": 59254.17,
-      "current_value": 77.03,
-      "pnl_pct": -22.97,
-      "pnl_usd": -22.97,
+      "current_price": 59177.13,
+      "current_value": 76.93,
+      "pnl_pct": -23.07,
+      "pnl_usd": -23.07,
       "trigger_reason": "RSI 1H (30.0)"
     },
     {
@@ -20773,10 +20773,10 @@
       "buy_price": 676.84,
       "invested": 100.0,
       "shares": 0.1477,
-      "current_price": 549.7,
-      "current_value": 81.19,
-      "pnl_pct": -18.81,
-      "pnl_usd": -18.81,
+      "current_price": 550.86,
+      "current_value": 81.36,
+      "pnl_pct": -18.64,
+      "pnl_usd": -18.64,
       "trigger_reason": "RSI 1H (28.7)"
     },
     {
@@ -20885,10 +20885,10 @@
       "buy_price": 49.73,
       "invested": 100.0,
       "shares": 2.0109,
-      "current_price": 43.74,
-      "current_value": 87.96,
-      "pnl_pct": -12.04,
-      "pnl_usd": -12.04,
+      "current_price": 43.93,
+      "current_value": 88.34,
+      "pnl_pct": -11.66,
+      "pnl_usd": -11.66,
       "trigger_reason": "RSI 1H (29.0)"
     },
     {
@@ -21011,10 +21011,10 @@
       "buy_price": 83.1,
       "invested": 100.0,
       "shares": 1.2034,
-      "current_price": 70.41,
-      "current_value": 84.73,
-      "pnl_pct": -15.27,
-      "pnl_usd": -15.27,
+      "current_price": 70.35,
+      "current_value": 84.66,
+      "pnl_pct": -15.34,
+      "pnl_usd": -15.34,
       "trigger_reason": "RSI 1D (21.1)"
     },
     {
@@ -21515,10 +21515,10 @@
       "buy_price": 73680.29,
       "invested": 100.0,
       "shares": 0.0014,
-      "current_price": 59254.17,
-      "current_value": 82.96,
-      "pnl_pct": -17.04,
-      "pnl_usd": -17.04,
+      "current_price": 59177.13,
+      "current_value": 82.85,
+      "pnl_pct": -17.15,
+      "pnl_usd": -17.15,
       "trigger_reason": "RSI 1D (29.4)"
     },
     {
@@ -21529,10 +21529,10 @@
       "buy_price": 2057.65,
       "invested": 100.0,
       "shares": 0.0486,
-      "current_price": 1643.76,
-      "current_value": 79.89,
-      "pnl_pct": -20.11,
-      "pnl_usd": -20.11,
+      "current_price": 1640.17,
+      "current_value": 79.71,
+      "pnl_pct": -20.29,
+      "pnl_usd": -20.29,
       "trigger_reason": "RSI 1D (30.0)"
     },
     {
@@ -21543,10 +21543,10 @@
       "buy_price": 679.94,
       "invested": 100.0,
       "shares": 0.1471,
-      "current_price": 549.7,
-      "current_value": 80.86,
-      "pnl_pct": -19.14,
-      "pnl_usd": -19.14,
+      "current_price": 550.86,
+      "current_value": 81.03,
+      "pnl_pct": -18.97,
+      "pnl_usd": -18.97,
       "trigger_reason": "RSI 1D (28.2)"
     },
     {
@@ -21557,10 +21557,10 @@
       "buy_price": 50.71,
       "invested": 100.0,
       "shares": 1.972,
-      "current_price": 43.74,
-      "current_value": 86.26,
-      "pnl_pct": -13.74,
-      "pnl_usd": -13.74,
+      "current_price": 43.93,
+      "current_value": 86.63,
+      "pnl_pct": -13.37,
+      "pnl_usd": -13.37,
       "trigger_reason": "RSI 1D (29.2)"
     },
     {
@@ -21921,10 +21921,10 @@
       "buy_price": 83.46,
       "invested": 100.0,
       "shares": 1.1982,
-      "current_price": 70.41,
-      "current_value": 84.37,
-      "pnl_pct": -15.63,
-      "pnl_usd": -15.63,
+      "current_price": 70.35,
+      "current_value": 84.29,
+      "pnl_pct": -15.71,
+      "pnl_usd": -15.71,
       "trigger_reason": "RSI 1D (19.0)"
     },
     {
@@ -21935,10 +21935,10 @@
       "buy_price": 680.9,
       "invested": 100.0,
       "shares": 0.1469,
-      "current_price": 549.7,
-      "current_value": 80.75,
-      "pnl_pct": -19.25,
-      "pnl_usd": -19.25,
+      "current_price": 550.86,
+      "current_value": 80.92,
+      "pnl_pct": -19.08,
+      "pnl_usd": -19.08,
       "trigger_reason": "RSI 1D (28.5)"
     },
     {
@@ -22285,10 +22285,10 @@
       "buy_price": 50.26,
       "invested": 100.0,
       "shares": 1.9897,
-      "current_price": 43.74,
-      "current_value": 87.03,
-      "pnl_pct": -12.97,
-      "pnl_usd": -12.97,
+      "current_price": 43.93,
+      "current_value": 87.41,
+      "pnl_pct": -12.59,
+      "pnl_usd": -12.59,
       "trigger_reason": "RSI 1D (28.5)"
     },
     {
@@ -22327,10 +22327,10 @@
       "buy_price": 73731.83,
       "invested": 100.0,
       "shares": 0.0014,
-      "current_price": 59254.17,
-      "current_value": 82.96,
-      "pnl_pct": -17.04,
-      "pnl_usd": -17.04,
+      "current_price": 59177.13,
+      "current_value": 82.85,
+      "pnl_pct": -17.15,
+      "pnl_usd": -17.15,
       "trigger_reason": "RSI 1D (29.5)"
     },
     {
@@ -22341,10 +22341,10 @@
       "buy_price": 2055.36,
       "invested": 100.0,
       "shares": 0.0487,
-      "current_price": 1643.76,
-      "current_value": 80.05,
-      "pnl_pct": -19.95,
-      "pnl_usd": -19.95,
+      "current_price": 1640.17,
+      "current_value": 79.88,
+      "pnl_pct": -20.12,
+      "pnl_usd": -20.12,
       "trigger_reason": "RSI 1D (29.8)"
     },
     {
@@ -22383,10 +22383,10 @@
       "buy_price": 10.03,
       "invested": 100.0,
       "shares": 9.9701,
-      "current_price": 9.03,
-      "current_value": 90.03,
-      "pnl_pct": -9.97,
-      "pnl_usd": -9.97,
+      "current_price": 9.02,
+      "current_value": 89.93,
+      "pnl_pct": -10.07,
+      "pnl_usd": -10.07,
       "trigger_reason": "RSI 1H (13.6)"
     },
     {
@@ -22719,10 +22719,10 @@
       "buy_price": 8.32,
       "invested": 100.0,
       "shares": 12.0192,
-      "current_price": 6.43,
-      "current_value": 77.28,
-      "pnl_pct": -22.72,
-      "pnl_usd": -22.72,
+      "current_price": 6.44,
+      "current_value": 77.4,
+      "pnl_pct": -22.6,
+      "pnl_usd": -22.6,
       "trigger_reason": "RSI 1H (22.3)"
     },
     {
@@ -22789,10 +22789,10 @@
       "buy_price": 71086.5,
       "invested": 100.0,
       "shares": 0.0014,
-      "current_price": 59254.17,
-      "current_value": 82.96,
-      "pnl_pct": -17.04,
-      "pnl_usd": -17.04,
+      "current_price": 59177.13,
+      "current_value": 82.85,
+      "pnl_pct": -17.15,
+      "pnl_usd": -17.15,
       "trigger_reason": "RSI 1H (12.1)"
     },
     {
@@ -22803,10 +22803,10 @@
       "buy_price": 2010.45,
       "invested": 100.0,
       "shares": 0.0497,
-      "current_price": 1643.76,
-      "current_value": 81.69,
-      "pnl_pct": -18.31,
-      "pnl_usd": -18.31,
+      "current_price": 1640.17,
+      "current_value": 81.52,
+      "pnl_pct": -18.48,
+      "pnl_usd": -18.48,
       "trigger_reason": "RSI 1H (24.0)"
     },
     {
@@ -22817,10 +22817,10 @@
       "buy_price": 81.47,
       "invested": 100.0,
       "shares": 1.2274,
-      "current_price": 70.41,
-      "current_value": 86.42,
-      "pnl_pct": -13.58,
-      "pnl_usd": -13.58,
+      "current_price": 70.35,
+      "current_value": 86.35,
+      "pnl_pct": -13.65,
+      "pnl_usd": -13.65,
       "trigger_reason": "RSI 1D (22.3)"
     },
     {
@@ -22831,10 +22831,10 @@
       "buy_price": 656.18,
       "invested": 100.0,
       "shares": 0.1524,
-      "current_price": 549.7,
-      "current_value": 83.77,
-      "pnl_pct": -16.23,
-      "pnl_usd": -16.23,
+      "current_price": 550.86,
+      "current_value": 83.95,
+      "pnl_pct": -16.05,
+      "pnl_usd": -16.05,
       "trigger_reason": "RSI 1H (24.4)"
     },
     {
@@ -23349,10 +23349,10 @@
       "buy_price": 8.33,
       "invested": 100.0,
       "shares": 12.0048,
-      "current_price": 6.43,
-      "current_value": 77.19,
-      "pnl_pct": -22.81,
-      "pnl_usd": -22.81,
+      "current_price": 6.44,
+      "current_value": 77.31,
+      "pnl_pct": -22.69,
+      "pnl_usd": -22.69,
       "trigger_reason": "RSI 1H (24.2)"
     },
     {
@@ -23489,10 +23489,10 @@
       "buy_price": 9.91,
       "invested": 100.0,
       "shares": 10.0908,
-      "current_price": 9.03,
-      "current_value": 91.12,
-      "pnl_pct": -8.88,
-      "pnl_usd": -8.88,
+      "current_price": 9.02,
+      "current_value": 91.02,
+      "pnl_pct": -8.98,
+      "pnl_usd": -8.98,
       "trigger_reason": "RSI 1D (29.1)"
     },
     {
@@ -23503,10 +23503,10 @@
       "buy_price": 48.86,
       "invested": 100.0,
       "shares": 2.0467,
-      "current_price": 43.74,
-      "current_value": 89.52,
-      "pnl_pct": -10.48,
-      "pnl_usd": -10.48,
+      "current_price": 43.93,
+      "current_value": 89.91,
+      "pnl_pct": -10.09,
+      "pnl_usd": -10.09,
       "trigger_reason": "RSI 1D (29.0)"
     },
     {
@@ -24077,10 +24077,10 @@
       "buy_price": 68290.12,
       "invested": 100.0,
       "shares": 0.0015,
-      "current_price": 59254.17,
-      "current_value": 88.88,
-      "pnl_pct": -11.12,
-      "pnl_usd": -11.12,
+      "current_price": 59177.13,
+      "current_value": 88.77,
+      "pnl_pct": -11.23,
+      "pnl_usd": -11.23,
       "trigger_reason": "RSI 1D (28.0)"
     },
     {
@@ -24091,10 +24091,10 @@
       "buy_price": 1930.14,
       "invested": 100.0,
       "shares": 0.0518,
-      "current_price": 1643.76,
-      "current_value": 85.15,
-      "pnl_pct": -14.85,
-      "pnl_usd": -14.85,
+      "current_price": 1640.17,
+      "current_value": 84.96,
+      "pnl_pct": -15.04,
+      "pnl_usd": -15.04,
       "trigger_reason": "RSI 1D (29.5)"
     },
     {
@@ -24105,10 +24105,10 @@
       "buy_price": 77.81,
       "invested": 100.0,
       "shares": 1.2852,
-      "current_price": 70.41,
-      "current_value": 90.49,
-      "pnl_pct": -9.51,
-      "pnl_usd": -9.51,
+      "current_price": 70.35,
+      "current_value": 90.41,
+      "pnl_pct": -9.59,
+      "pnl_usd": -9.59,
       "trigger_reason": "RSI 1D (17.5)"
     },
     {
@@ -24119,10 +24119,10 @@
       "buy_price": 631.05,
       "invested": 100.0,
       "shares": 0.1585,
-      "current_price": 549.7,
-      "current_value": 87.13,
-      "pnl_pct": -12.87,
-      "pnl_usd": -12.87,
+      "current_price": 550.86,
+      "current_value": 87.31,
+      "pnl_pct": -12.69,
+      "pnl_usd": -12.69,
       "trigger_reason": "RSI 1D (27.7)"
     },
     {
@@ -24609,10 +24609,10 @@
       "buy_price": 9.84,
       "invested": 100.0,
       "shares": 10.1626,
-      "current_price": 9.03,
-      "current_value": 91.77,
-      "pnl_pct": -8.23,
-      "pnl_usd": -8.23,
+      "current_price": 9.02,
+      "current_value": 91.67,
+      "pnl_pct": -8.33,
+      "pnl_usd": -8.33,
       "trigger_reason": "RSI 1D (28.6)"
     },
     {
@@ -24623,10 +24623,10 @@
       "buy_price": 49.43,
       "invested": 100.0,
       "shares": 2.0231,
-      "current_price": 43.74,
-      "current_value": 88.49,
-      "pnl_pct": -11.51,
-      "pnl_usd": -11.51,
+      "current_price": 43.93,
+      "current_value": 88.87,
+      "pnl_pct": -11.13,
+      "pnl_usd": -11.13,
       "trigger_reason": "RSI 1D (30.0)"
     },
     {
@@ -24665,10 +24665,10 @@
       "buy_price": 8.09,
       "invested": 100.0,
       "shares": 12.3609,
-      "current_price": 6.43,
-      "current_value": 79.48,
-      "pnl_pct": -20.52,
-      "pnl_usd": -20.52,
+      "current_price": 6.44,
+      "current_value": 79.6,
+      "pnl_pct": -20.4,
+      "pnl_usd": -20.4,
       "trigger_reason": "RSI 1H (23.4)"
     },
     {
@@ -24735,10 +24735,10 @@
       "buy_price": 63445.88,
       "invested": 100.0,
       "shares": 0.0016,
-      "current_price": 59254.17,
-      "current_value": 94.81,
-      "pnl_pct": -5.19,
-      "pnl_usd": -5.19,
+      "current_price": 59177.13,
+      "current_value": 94.68,
+      "pnl_pct": -5.32,
+      "pnl_usd": -5.32,
       "trigger_reason": "RSI 1D (21.8)"
     },
     {
@@ -24749,10 +24749,10 @@
       "buy_price": 1743.05,
       "invested": 100.0,
       "shares": 0.0574,
-      "current_price": 1643.76,
-      "current_value": 94.35,
-      "pnl_pct": -5.65,
-      "pnl_usd": -5.65,
+      "current_price": 1640.17,
+      "current_value": 94.15,
+      "pnl_pct": -5.85,
+      "pnl_usd": -5.85,
       "trigger_reason": "RSI 1D (22.7)"
     },
     {
@@ -24763,10 +24763,10 @@
       "buy_price": 69.47,
       "invested": 100.0,
       "shares": 1.4395,
-      "current_price": 70.41,
-      "current_value": 101.36,
-      "pnl_pct": 1.36,
-      "pnl_usd": 1.36,
+      "current_price": 70.35,
+      "current_value": 101.27,
+      "pnl_pct": 1.27,
+      "pnl_usd": 1.27,
       "trigger_reason": "RSI 1D (13.8)"
     },
     {
@@ -24777,10 +24777,10 @@
       "buy_price": 576.71,
       "invested": 100.0,
       "shares": 0.1734,
-      "current_price": 549.7,
-      "current_value": 95.32,
-      "pnl_pct": -4.68,
-      "pnl_usd": -4.68,
+      "current_price": 550.86,
+      "current_value": 95.52,
+      "pnl_pct": -4.48,
+      "pnl_usd": -4.48,
       "trigger_reason": "RSI 1D (20.8)"
     },
     {
@@ -25253,10 +25253,10 @@
       "buy_price": 6.99,
       "invested": 100.0,
       "shares": 14.3062,
-      "current_price": 6.43,
-      "current_value": 91.99,
-      "pnl_pct": -8.01,
-      "pnl_usd": -8.01,
+      "current_price": 6.44,
+      "current_value": 92.13,
+      "pnl_pct": -7.87,
+      "pnl_usd": -7.87,
       "trigger_reason": "RSI 1H (8.8)"
     },
     {
@@ -25267,10 +25267,10 @@
       "buy_price": 8.83,
       "invested": 100.0,
       "shares": 11.325,
-      "current_price": 9.03,
-      "current_value": 102.26,
-      "pnl_pct": 2.26,
-      "pnl_usd": 2.26,
+      "current_price": 9.02,
+      "current_value": 102.15,
+      "pnl_pct": 2.15,
+      "pnl_usd": 2.15,
       "trigger_reason": "RSI 1D (18.8)"
     },
     {
@@ -25281,10 +25281,10 @@
       "buy_price": 43.58,
       "invested": 100.0,
       "shares": 2.2946,
-      "current_price": 43.74,
-      "current_value": 100.37,
-      "pnl_pct": 0.37,
-      "pnl_usd": 0.37,
+      "current_price": 43.93,
+      "current_value": 100.8,
+      "pnl_pct": 0.8,
+      "pnl_usd": 0.8,
       "trigger_reason": "RSI 1D (22.3)"
     },
     {
@@ -25407,10 +25407,10 @@
       "buy_price": 64770.29,
       "invested": 100.0,
       "shares": 0.0015,
-      "current_price": 59254.17,
-      "current_value": 88.88,
-      "pnl_pct": -11.12,
-      "pnl_usd": -11.12,
+      "current_price": 59177.13,
+      "current_value": 88.77,
+      "pnl_pct": -11.23,
+      "pnl_usd": -11.23,
       "trigger_reason": "RSI 1D (21.9)"
     },
     {
@@ -25421,10 +25421,10 @@
       "buy_price": 1810.83,
       "invested": 100.0,
       "shares": 0.0552,
-      "current_price": 1643.76,
-      "current_value": 90.74,
-      "pnl_pct": -9.26,
-      "pnl_usd": -9.26,
+      "current_price": 1640.17,
+      "current_value": 90.54,
+      "pnl_pct": -9.46,
+      "pnl_usd": -9.46,
       "trigger_reason": "RSI 1D (25.1)"
     },
     {
@@ -25435,10 +25435,10 @@
       "buy_price": 71.46,
       "invested": 100.0,
       "shares": 1.3994,
-      "current_price": 70.41,
-      "current_value": 98.53,
-      "pnl_pct": -1.47,
-      "pnl_usd": -1.47,
+      "current_price": 70.35,
+      "current_value": 98.45,
+      "pnl_pct": -1.55,
+      "pnl_usd": -1.55,
       "trigger_reason": "RSI 1D (17.6)"
     },
     {
@@ -25449,10 +25449,10 @@
       "buy_price": 592.94,
       "invested": 100.0,
       "shares": 0.1687,
-      "current_price": 549.7,
-      "current_value": 92.73,
-      "pnl_pct": -7.27,
-      "pnl_usd": -7.27,
+      "current_price": 550.86,
+      "current_value": 92.93,
+      "pnl_pct": -7.07,
+      "pnl_usd": -7.07,
       "trigger_reason": "RSI 1D (22.1)"
     },
     {
@@ -25939,10 +25939,10 @@
       "buy_price": 9.15,
       "invested": 100.0,
       "shares": 10.929,
-      "current_price": 9.03,
-      "current_value": 98.69,
-      "pnl_pct": -1.31,
-      "pnl_usd": -1.31,
+      "current_price": 9.02,
+      "current_value": 98.58,
+      "pnl_pct": -1.42,
+      "pnl_usd": -1.42,
       "trigger_reason": "RSI 1D (25.2)"
     },
     {
@@ -25953,10 +25953,10 @@
       "buy_price": 44.87,
       "invested": 100.0,
       "shares": 2.2287,
-      "current_price": 43.74,
-      "current_value": 97.48,
-      "pnl_pct": -2.52,
-      "pnl_usd": -2.52,
+      "current_price": 43.93,
+      "current_value": 97.91,
+      "pnl_pct": -2.09,
+      "pnl_usd": -2.09,
       "trigger_reason": "RSI 1D (25.1)"
     },
     {
@@ -26681,10 +26681,10 @@
       "buy_price": 64541.71,
       "invested": 100.0,
       "shares": 0.0015,
-      "current_price": 59254.17,
-      "current_value": 88.88,
-      "pnl_pct": -11.12,
-      "pnl_usd": -11.12,
+      "current_price": 59177.13,
+      "current_value": 88.77,
+      "pnl_pct": -11.23,
+      "pnl_usd": -11.23,
       "trigger_reason": "RSI 1D (24.4)"
     },
     {
@@ -26695,10 +26695,10 @@
       "buy_price": 1812.18,
       "invested": 100.0,
       "shares": 0.0552,
-      "current_price": 1643.76,
-      "current_value": 90.74,
-      "pnl_pct": -9.26,
-      "pnl_usd": -9.26,
+      "current_price": 1640.17,
+      "current_value": 90.54,
+      "pnl_pct": -9.46,
+      "pnl_usd": -9.46,
       "trigger_reason": "RSI 1D (27.1)"
     },
     {
@@ -26709,10 +26709,10 @@
       "buy_price": 71.37,
       "invested": 100.0,
       "shares": 1.4011,
-      "current_price": 70.41,
-      "current_value": 98.65,
-      "pnl_pct": -1.35,
-      "pnl_usd": -1.35,
+      "current_price": 70.35,
+      "current_value": 98.57,
+      "pnl_pct": -1.43,
+      "pnl_usd": -1.43,
       "trigger_reason": "RSI 1D (21.0)"
     },
     {
@@ -26723,10 +26723,10 @@
       "buy_price": 589.4,
       "invested": 100.0,
       "shares": 0.1697,
-      "current_price": 549.7,
-      "current_value": 93.28,
-      "pnl_pct": -6.72,
-      "pnl_usd": -6.72,
+      "current_price": 550.86,
+      "current_value": 93.48,
+      "pnl_pct": -6.52,
+      "pnl_usd": -6.52,
       "trigger_reason": "RSI 1D (24.0)"
     },
     {
@@ -27465,10 +27465,10 @@
       "buy_price": 9.09,
       "invested": 100.0,
       "shares": 11.0011,
-      "current_price": 9.03,
-      "current_value": 99.34,
-      "pnl_pct": -0.66,
-      "pnl_usd": -0.66,
+      "current_price": 9.02,
+      "current_value": 99.23,
+      "pnl_pct": -0.77,
+      "pnl_usd": -0.77,
       "trigger_reason": "RSI 1D (27.8)"
     },
     {
@@ -27479,10 +27479,10 @@
       "buy_price": 44.39,
       "invested": 100.0,
       "shares": 2.2528,
-      "current_price": 43.74,
-      "current_value": 98.54,
-      "pnl_pct": -1.46,
-      "pnl_usd": -1.46,
+      "current_price": 43.93,
+      "current_value": 98.97,
+      "pnl_pct": -1.03,
+      "pnl_usd": -1.03,
       "trigger_reason": "RSI 1D (28.2)"
     },
     {
@@ -28347,10 +28347,10 @@
       "buy_price": 64608.34,
       "invested": 100.0,
       "shares": 0.0015,
-      "current_price": 59254.17,
-      "current_value": 88.88,
-      "pnl_pct": -11.12,
-      "pnl_usd": -11.12,
+      "current_price": 59177.13,
+      "current_value": 88.77,
+      "pnl_pct": -11.23,
+      "pnl_usd": -11.23,
       "trigger_reason": "RSI 1D (22.3)"
     },
     {
@@ -28361,10 +28361,10 @@
       "buy_price": 1815.0,
       "invested": 100.0,
       "shares": 0.0551,
-      "current_price": 1643.76,
-      "current_value": 90.57,
-      "pnl_pct": -9.43,
-      "pnl_usd": -9.43,
+      "current_price": 1640.17,
+      "current_value": 90.37,
+      "pnl_pct": -9.63,
+      "pnl_usd": -9.63,
       "trigger_reason": "RSI 1D (25.3)"
     },
     {
@@ -28375,10 +28375,10 @@
       "buy_price": 74.76,
       "invested": 100.0,
       "shares": 1.3376,
-      "current_price": 70.41,
-      "current_value": 94.18,
-      "pnl_pct": -5.82,
-      "pnl_usd": -5.82,
+      "current_price": 70.35,
+      "current_value": 94.1,
+      "pnl_pct": -5.9,
+      "pnl_usd": -5.9,
       "trigger_reason": "RSI 1D (25.7)"
     },
     {
@@ -28389,10 +28389,10 @@
       "buy_price": 594.11,
       "invested": 100.0,
       "shares": 0.1683,
-      "current_price": 549.7,
-      "current_value": 92.51,
-      "pnl_pct": -7.49,
-      "pnl_usd": -7.49,
+      "current_price": 550.86,
+      "current_value": 92.71,
+      "pnl_pct": -7.29,
+      "pnl_usd": -7.29,
       "trigger_reason": "RSI 1D (25.2)"
     },
     {
@@ -29439,10 +29439,10 @@
       "buy_price": 44.69,
       "invested": 100.0,
       "shares": 2.2376,
-      "current_price": 43.74,
-      "current_value": 97.87,
-      "pnl_pct": -2.13,
-      "pnl_usd": -2.13,
+      "current_price": 43.93,
+      "current_value": 98.3,
+      "pnl_pct": -1.7,
+      "pnl_usd": -1.7,
       "trigger_reason": "RSI 1D (26.7)"
     },
     {
@@ -29523,10 +29523,10 @@
       "buy_price": 9.15,
       "invested": 100.0,
       "shares": 10.929,
-      "current_price": 9.03,
-      "current_value": 98.69,
-      "pnl_pct": -1.31,
-      "pnl_usd": -1.31,
+      "current_price": 9.02,
+      "current_value": 98.58,
+      "pnl_pct": -1.42,
+      "pnl_usd": -1.42,
       "trigger_reason": "RSI 1D (28.8)"
     },
     {
@@ -29649,10 +29649,10 @@
       "buy_price": 7.07,
       "invested": 100.0,
       "shares": 14.1443,
-      "current_price": 6.43,
-      "current_value": 90.95,
-      "pnl_pct": -9.05,
-      "pnl_usd": -9.05,
+      "current_price": 6.44,
+      "current_value": 91.09,
+      "pnl_pct": -8.91,
+      "pnl_usd": -8.91,
       "trigger_reason": "RSI 1H (25.2)"
     },
     {
@@ -30181,10 +30181,10 @@
       "buy_price": 63142.45,
       "invested": 100.0,
       "shares": 0.0016,
-      "current_price": 59254.17,
-      "current_value": 94.81,
-      "pnl_pct": -5.19,
-      "pnl_usd": -5.19,
+      "current_price": 59177.13,
+      "current_value": 94.68,
+      "pnl_pct": -5.32,
+      "pnl_usd": -5.32,
       "trigger_reason": "RSI 1D (9.8)"
     },
     {
@@ -30195,10 +30195,10 @@
       "buy_price": 1784.3,
       "invested": 100.0,
       "shares": 0.056,
-      "current_price": 1643.76,
-      "current_value": 92.05,
-      "pnl_pct": -7.95,
-      "pnl_usd": -7.95,
+      "current_price": 1640.17,
+      "current_value": 91.85,
+      "pnl_pct": -8.15,
+      "pnl_usd": -8.15,
       "trigger_reason": "RSI 1D (10.8)"
     },
     {
@@ -30209,10 +30209,10 @@
       "buy_price": 73.69,
       "invested": 100.0,
       "shares": 1.357,
-      "current_price": 70.41,
-      "current_value": 95.55,
-      "pnl_pct": -4.45,
-      "pnl_usd": -4.45,
+      "current_price": 70.35,
+      "current_value": 95.46,
+      "pnl_pct": -4.54,
+      "pnl_usd": -4.54,
       "trigger_reason": "RSI 1D (20.2)"
     },
     {
@@ -30223,10 +30223,10 @@
       "buy_price": 583.87,
       "invested": 100.0,
       "shares": 0.1713,
-      "current_price": 549.7,
-      "current_value": 94.16,
-      "pnl_pct": -5.84,
-      "pnl_usd": -5.84,
+      "current_price": 550.86,
+      "current_value": 94.36,
+      "pnl_pct": -5.64,
+      "pnl_usd": -5.64,
       "trigger_reason": "RSI 1D (16.7)"
     },
     {
@@ -31357,10 +31357,10 @@
       "buy_price": 9.07,
       "invested": 100.0,
       "shares": 11.0254,
-      "current_price": 9.03,
-      "current_value": 99.56,
-      "pnl_pct": -0.44,
-      "pnl_usd": -0.44,
+      "current_price": 9.02,
+      "current_value": 99.45,
+      "pnl_pct": -0.55,
+      "pnl_usd": -0.55,
       "trigger_reason": "RSI 1D (23.4)"
     },
     {
@@ -31371,10 +31371,10 @@
       "buy_price": 44.24,
       "invested": 100.0,
       "shares": 2.2604,
-      "current_price": 43.74,
-      "current_value": 98.87,
-      "pnl_pct": -1.13,
-      "pnl_usd": -1.13,
+      "current_price": 43.93,
+      "current_value": 99.3,
+      "pnl_pct": -0.7,
+      "pnl_usd": -0.7,
       "trigger_reason": "RSI 1D (20.8)"
     },
     {
@@ -31931,10 +31931,10 @@
       "buy_price": 61917.84,
       "invested": 100.0,
       "shares": 0.0016,
-      "current_price": 59254.17,
-      "current_value": 94.81,
-      "pnl_pct": -5.19,
-      "pnl_usd": -5.19,
+      "current_price": 59177.13,
+      "current_value": 94.68,
+      "pnl_pct": -5.32,
+      "pnl_usd": -5.32,
       "trigger_reason": "RSI 1D (11.5)"
     },
     {
@@ -31945,10 +31945,10 @@
       "buy_price": 1750.11,
       "invested": 100.0,
       "shares": 0.0571,
-      "current_price": 1643.76,
-      "current_value": 93.86,
-      "pnl_pct": -6.14,
-      "pnl_usd": -6.14,
+      "current_price": 1640.17,
+      "current_value": 93.65,
+      "pnl_pct": -6.35,
+      "pnl_usd": -6.35,
       "trigger_reason": "RSI 1D (13.3)"
     },
     {
@@ -31959,10 +31959,10 @@
       "buy_price": 72.68,
       "invested": 100.0,
       "shares": 1.3759,
-      "current_price": 70.41,
-      "current_value": 96.88,
-      "pnl_pct": -3.12,
-      "pnl_usd": -3.12,
+      "current_price": 70.35,
+      "current_value": 96.79,
+      "pnl_pct": -3.21,
+      "pnl_usd": -3.21,
       "trigger_reason": "RSI 1D (23.6)"
     },
     {
@@ -31973,10 +31973,10 @@
       "buy_price": 576.61,
       "invested": 100.0,
       "shares": 0.1734,
-      "current_price": 549.7,
-      "current_value": 95.32,
-      "pnl_pct": -4.68,
-      "pnl_usd": -4.68,
+      "current_price": 550.86,
+      "current_value": 95.52,
+      "pnl_pct": -4.48,
+      "pnl_usd": -4.48,
       "trigger_reason": "RSI 1D (18.9)"
     },
     {
@@ -33065,10 +33065,10 @@
       "buy_price": 9.0,
       "invested": 100.0,
       "shares": 11.1111,
-      "current_price": 9.03,
-      "current_value": 100.33,
-      "pnl_pct": 0.33,
-      "pnl_usd": 0.33,
+      "current_price": 9.02,
+      "current_value": 100.22,
+      "pnl_pct": 0.22,
+      "pnl_usd": 0.22,
       "trigger_reason": "RSI 1D (27.9)"
     },
     {
@@ -33079,10 +33079,10 @@
       "buy_price": 42.19,
       "invested": 100.0,
       "shares": 2.3702,
-      "current_price": 43.74,
-      "current_value": 103.67,
-      "pnl_pct": 3.67,
-      "pnl_usd": 3.67,
+      "current_price": 43.93,
+      "current_value": 104.12,
+      "pnl_pct": 4.12,
+      "pnl_usd": 4.12,
       "trigger_reason": "RSI 1D (23.8)"
     },
     {
@@ -33149,10 +33149,10 @@
       "buy_price": 6.86,
       "invested": 100.0,
       "shares": 14.5773,
-      "current_price": 6.43,
-      "current_value": 93.73,
-      "pnl_pct": -6.27,
-      "pnl_usd": -6.27,
+      "current_price": 6.44,
+      "current_value": 93.88,
+      "pnl_pct": -6.12,
+      "pnl_usd": -6.12,
       "trigger_reason": "RSI 1H (30.0)"
     },
     {
@@ -34073,10 +34073,10 @@
       "buy_price": 58912.42,
       "invested": 100.0,
       "shares": 0.0017,
-      "current_price": 59254.17,
-      "current_value": 100.73,
-      "pnl_pct": 0.73,
-      "pnl_usd": 0.73,
+      "current_price": 59177.13,
+      "current_value": 100.6,
+      "pnl_pct": 0.6,
+      "pnl_usd": 0.6,
       "trigger_reason": "RSI 1D (10.0)"
     },
     {
@@ -34087,10 +34087,10 @@
       "buy_price": 1620.16,
       "invested": 100.0,
       "shares": 0.0617,
-      "current_price": 1643.76,
-      "current_value": 101.42,
-      "pnl_pct": 1.42,
-      "pnl_usd": 1.42,
+      "current_price": 1640.17,
+      "current_value": 101.2,
+      "pnl_pct": 1.2,
+      "pnl_usd": 1.2,
       "trigger_reason": "RSI 1D (11.1)"
     },
     {
@@ -34101,10 +34101,10 @@
       "buy_price": 68.83,
       "invested": 100.0,
       "shares": 1.4529,
-      "current_price": 70.41,
-      "current_value": 102.3,
-      "pnl_pct": 2.3,
-      "pnl_usd": 2.3,
+      "current_price": 70.35,
+      "current_value": 102.21,
+      "pnl_pct": 2.21,
+      "pnl_usd": 2.21,
       "trigger_reason": "RSI 1D (18.9)"
     },
     {
@@ -34115,10 +34115,10 @@
       "buy_price": 538.93,
       "invested": 100.0,
       "shares": 0.1856,
-      "current_price": 549.7,
-      "current_value": 102.02,
-      "pnl_pct": 2.02,
-      "pnl_usd": 2.02,
+      "current_price": 550.86,
+      "current_value": 102.24,
+      "pnl_pct": 2.24,
+      "pnl_usd": 2.24,
       "trigger_reason": "RSI 1D (13.6)"
     },
     {
@@ -35403,10 +35403,10 @@
       "buy_price": 6.5,
       "invested": 100.0,
       "shares": 15.3846,
-      "current_price": 6.43,
-      "current_value": 98.92,
-      "pnl_pct": -1.08,
-      "pnl_usd": -1.08,
+      "current_price": 6.44,
+      "current_value": 99.08,
+      "pnl_pct": -0.92,
+      "pnl_usd": -0.92,
       "trigger_reason": "RSI 1D (28.9)"
     },
     {
@@ -35417,10 +35417,10 @@
       "buy_price": 8.54,
       "invested": 100.0,
       "shares": 11.7096,
-      "current_price": 9.03,
-      "current_value": 105.74,
-      "pnl_pct": 5.74,
-      "pnl_usd": 5.74,
+      "current_price": 9.02,
+      "current_value": 105.62,
+      "pnl_pct": 5.62,
+      "pnl_usd": 5.62,
       "trigger_reason": "RSI 1D (21.2)"
     },
     {
@@ -35431,10 +35431,10 @@
       "buy_price": 40.6,
       "invested": 100.0,
       "shares": 2.4631,
-      "current_price": 43.74,
-      "current_value": 107.74,
-      "pnl_pct": 7.74,
-      "pnl_usd": 7.74,
+      "current_price": 43.93,
+      "current_value": 108.2,
+      "pnl_pct": 8.2,
+      "pnl_usd": 8.2,
       "trigger_reason": "RSI 1D (17.7)"
     },
     {
@@ -35809,10 +35809,10 @@
       "buy_price": 60053.18,
       "invested": 100.0,
       "shares": 0.0017,
-      "current_price": 59254.17,
-      "current_value": 100.73,
-      "pnl_pct": 0.73,
-      "pnl_usd": 0.73,
+      "current_price": 59177.13,
+      "current_value": 100.6,
+      "pnl_pct": 0.6,
+      "pnl_usd": 0.6,
       "trigger_reason": "RSI 1D (15.0)"
     },
     {
@@ -35823,10 +35823,10 @@
       "buy_price": 1679.91,
       "invested": 100.0,
       "shares": 0.0595,
-      "current_price": 1643.76,
-      "current_value": 97.8,
-      "pnl_pct": -2.2,
-      "pnl_usd": -2.2,
+      "current_price": 1640.17,
+      "current_value": 97.59,
+      "pnl_pct": -2.41,
+      "pnl_usd": -2.41,
       "trigger_reason": "RSI 1D (17.3)"
     },
     {
@@ -35837,10 +35837,10 @@
       "buy_price": 70.15,
       "invested": 100.0,
       "shares": 1.4255,
-      "current_price": 70.41,
-      "current_value": 100.37,
-      "pnl_pct": 0.37,
-      "pnl_usd": 0.37,
+      "current_price": 70.35,
+      "current_value": 100.28,
+      "pnl_pct": 0.28,
+      "pnl_usd": 0.28,
       "trigger_reason": "RSI 1D (22.3)"
     },
     {
@@ -35851,10 +35851,10 @@
       "buy_price": 548.9,
       "invested": 100.0,
       "shares": 0.1822,
-      "current_price": 549.7,
-      "current_value": 100.16,
-      "pnl_pct": 0.16,
-      "pnl_usd": 0.16,
+      "current_price": 550.86,
+      "current_value": 100.37,
+      "pnl_pct": 0.37,
+      "pnl_usd": 0.37,
       "trigger_reason": "RSI 1D (16.7)"
     },
     {
@@ -37153,10 +37153,10 @@
       "buy_price": 8.59,
       "invested": 100.0,
       "shares": 11.6414,
-      "current_price": 9.03,
-      "current_value": 105.12,
-      "pnl_pct": 5.12,
-      "pnl_usd": 5.12,
+      "current_price": 9.02,
+      "current_value": 105.01,
+      "pnl_pct": 5.01,
+      "pnl_usd": 5.01,
       "trigger_reason": "RSI 1D (22.3)"
     },
     {
@@ -37167,10 +37167,10 @@
       "buy_price": 39.67,
       "invested": 100.0,
       "shares": 2.5208,
-      "current_price": 43.74,
-      "current_value": 110.26,
-      "pnl_pct": 10.26,
-      "pnl_usd": 10.26,
+      "current_price": 43.93,
+      "current_value": 110.74,
+      "pnl_pct": 10.74,
+      "pnl_usd": 10.74,
       "trigger_reason": "RSI 1D (17.2)"
     },
     {
@@ -37237,10 +37237,10 @@
       "buy_price": 6.49,
       "invested": 100.0,
       "shares": 15.4083,
-      "current_price": 6.43,
-      "current_value": 99.08,
-      "pnl_pct": -0.92,
-      "pnl_usd": -0.92,
+      "current_price": 6.44,
+      "current_value": 99.23,
+      "pnl_pct": -0.77,
+      "pnl_usd": -0.77,
       "trigger_reason": "RSI 1D (29.5)"
     },
     {
@@ -37545,10 +37545,10 @@
       "buy_price": 61201.72,
       "invested": 100.0,
       "shares": 0.0016,
-      "current_price": 59254.17,
-      "current_value": 94.81,
-      "pnl_pct": -5.19,
-      "pnl_usd": -5.19,
+      "current_price": 59177.13,
+      "current_value": 94.68,
+      "pnl_pct": -5.32,
+      "pnl_usd": -5.32,
       "trigger_reason": "RSI 1D (20.1)"
     },
     {
@@ -37559,10 +37559,10 @@
       "buy_price": 1717.21,
       "invested": 100.0,
       "shares": 0.0582,
-      "current_price": 1643.76,
-      "current_value": 95.67,
-      "pnl_pct": -4.33,
-      "pnl_usd": -4.33,
+      "current_price": 1640.17,
+      "current_value": 95.46,
+      "pnl_pct": -4.54,
+      "pnl_usd": -4.54,
       "trigger_reason": "RSI 1WK (25.3)"
     },
     {
@@ -37573,10 +37573,10 @@
       "buy_price": 70.66,
       "invested": 100.0,
       "shares": 1.4152,
-      "current_price": 70.41,
-      "current_value": 99.64,
-      "pnl_pct": -0.36,
-      "pnl_usd": -0.36,
+      "current_price": 70.35,
+      "current_value": 99.56,
+      "pnl_pct": -0.44,
+      "pnl_usd": -0.44,
       "trigger_reason": "RSI 1D (25.9)"
     },
     {
@@ -37587,10 +37587,10 @@
       "buy_price": 559.28,
       "invested": 100.0,
       "shares": 0.1788,
-      "current_price": 549.7,
-      "current_value": 98.29,
-      "pnl_pct": -1.71,
-      "pnl_usd": -1.71,
+      "current_price": 550.86,
+      "current_value": 98.49,
+      "pnl_pct": -1.51,
+      "pnl_usd": -1.51,
       "trigger_reason": "RSI 1D (21.6)"
     },
     {
@@ -38889,10 +38889,10 @@
       "buy_price": 8.84,
       "invested": 100.0,
       "shares": 11.3122,
-      "current_price": 9.03,
-      "current_value": 102.15,
-      "pnl_pct": 2.15,
-      "pnl_usd": 2.15,
+      "current_price": 9.02,
+      "current_value": 102.04,
+      "pnl_pct": 2.04,
+      "pnl_usd": 2.04,
       "trigger_reason": "RSI 1D (29.9)"
     },
     {
@@ -38903,10 +38903,10 @@
       "buy_price": 39.96,
       "invested": 100.0,
       "shares": 2.5025,
-      "current_price": 43.74,
-      "current_value": 109.46,
-      "pnl_pct": 9.46,
-      "pnl_usd": 9.46,
+      "current_price": 43.93,
+      "current_value": 109.93,
+      "pnl_pct": 9.93,
+      "pnl_usd": 9.93,
       "trigger_reason": "RSI 1D (20.5)"
     },
     {
@@ -38973,10 +38973,10 @@
       "buy_price": 6.72,
       "invested": 100.0,
       "shares": 14.881,
-      "current_price": 6.43,
-      "current_value": 95.68,
-      "pnl_pct": -4.32,
-      "pnl_usd": -4.32,
+      "current_price": 6.44,
+      "current_value": 95.83,
+      "pnl_pct": -4.17,
+      "pnl_usd": -4.17,
       "trigger_reason": "RSI 1D (21.9)"
     },
     {
@@ -39085,10 +39085,10 @@
       "buy_price": 61222.23,
       "invested": 100.0,
       "shares": 0.0016,
-      "current_price": 59254.17,
-      "current_value": 94.81,
-      "pnl_pct": -5.19,
-      "pnl_usd": -5.19,
+      "current_price": 59177.13,
+      "current_value": 94.68,
+      "pnl_pct": -5.32,
+      "pnl_usd": -5.32,
       "trigger_reason": "RSI 1WK (30.0)"
     },
     {
@@ -39099,10 +39099,10 @@
       "buy_price": 1707.93,
       "invested": 100.0,
       "shares": 0.0586,
-      "current_price": 1643.76,
-      "current_value": 96.32,
-      "pnl_pct": -3.68,
-      "pnl_usd": -3.68,
+      "current_price": 1640.17,
+      "current_value": 96.11,
+      "pnl_pct": -3.89,
+      "pnl_usd": -3.89,
       "trigger_reason": "RSI 1WK (23.9)"
     },
     {
@@ -39113,10 +39113,10 @@
       "buy_price": 72.09,
       "invested": 100.0,
       "shares": 1.3872,
-      "current_price": 70.41,
-      "current_value": 97.67,
-      "pnl_pct": -2.33,
-      "pnl_usd": -2.33,
+      "current_price": 70.35,
+      "current_value": 97.59,
+      "pnl_pct": -2.41,
+      "pnl_usd": -2.41,
       "trigger_reason": "RSI 1D (28.4)"
     },
     {
@@ -39127,10 +39127,10 @@
       "buy_price": 557.52,
       "invested": 100.0,
       "shares": 0.1794,
-      "current_price": 549.7,
-      "current_value": 98.62,
-      "pnl_pct": -1.38,
-      "pnl_usd": -1.38,
+      "current_price": 550.86,
+      "current_value": 98.82,
+      "pnl_pct": -1.18,
+      "pnl_usd": -1.18,
       "trigger_reason": "RSI 1D (18.7)"
     },
     {
@@ -39827,10 +39827,10 @@
       "buy_price": 6.81,
       "invested": 100.0,
       "shares": 14.6843,
-      "current_price": 6.43,
-      "current_value": 94.42,
-      "pnl_pct": -5.58,
-      "pnl_usd": -5.58,
+      "current_price": 6.44,
+      "current_value": 94.57,
+      "pnl_pct": -5.43,
+      "pnl_usd": -5.43,
       "trigger_reason": "RSI 1D (23.8)"
     },
     {
@@ -39841,10 +39841,10 @@
       "buy_price": 9.05,
       "invested": 100.0,
       "shares": 11.0497,
-      "current_price": 9.03,
-      "current_value": 99.78,
-      "pnl_pct": -0.22,
-      "pnl_usd": -0.22,
+      "current_price": 9.02,
+      "current_value": 99.67,
+      "pnl_pct": -0.33,
+      "pnl_usd": -0.33,
       "trigger_reason": "RSI 1D (29.2)"
     },
     {
@@ -39855,10 +39855,10 @@
       "buy_price": 41.58,
       "invested": 100.0,
       "shares": 2.405,
-      "current_price": 43.74,
-      "current_value": 105.19,
-      "pnl_pct": 5.19,
-      "pnl_usd": 5.19,
+      "current_price": 43.93,
+      "current_value": 105.65,
+      "pnl_pct": 5.65,
+      "pnl_usd": 5.65,
       "trigger_reason": "RSI 1D (22.0)"
     },
     {
@@ -40345,10 +40345,10 @@
       "buy_price": 59217.15,
       "invested": 100.0,
       "shares": 0.0017,
-      "current_price": 59254.17,
-      "current_value": 100.73,
-      "pnl_pct": 0.73,
-      "pnl_usd": 0.73,
+      "current_price": 59177.13,
+      "current_value": 100.6,
+      "pnl_pct": 0.6,
+      "pnl_usd": 0.6,
       "trigger_reason": "RSI 1WK (28.5)"
     },
     {
@@ -40359,10 +40359,10 @@
       "buy_price": 1658.57,
       "invested": 100.0,
       "shares": 0.0603,
-      "current_price": 1643.76,
-      "current_value": 99.12,
-      "pnl_pct": -0.88,
-      "pnl_usd": -0.88,
+      "current_price": 1640.17,
+      "current_value": 98.9,
+      "pnl_pct": -1.1,
+      "pnl_usd": -1.1,
       "trigger_reason": "RSI 1WK (23.1)"
     },
     {
@@ -40373,10 +40373,10 @@
       "buy_price": 69.01,
       "invested": 100.0,
       "shares": 1.4491,
-      "current_price": 70.41,
-      "current_value": 102.03,
-      "pnl_pct": 2.03,
-      "pnl_usd": 2.03,
+      "current_price": 70.35,
+      "current_value": 101.94,
+      "pnl_pct": 1.94,
+      "pnl_usd": 1.94,
       "trigger_reason": "RSI 1D (28.4)"
     },
     {
@@ -40387,10 +40387,10 @@
       "buy_price": 541.75,
       "invested": 100.0,
       "shares": 0.1846,
-      "current_price": 549.7,
-      "current_value": 101.47,
-      "pnl_pct": 1.47,
-      "pnl_usd": 1.47,
+      "current_price": 550.86,
+      "current_value": 101.69,
+      "pnl_pct": 1.69,
+      "pnl_usd": 1.69,
       "trigger_reason": "RSI 1D (18.2)"
     },
     {
@@ -40919,10 +40919,10 @@
       "buy_price": 6.51,
       "invested": 100.0,
       "shares": 15.361,
-      "current_price": 6.43,
-      "current_value": 98.77,
-      "pnl_pct": -1.23,
-      "pnl_usd": -1.23,
+      "current_price": 6.44,
+      "current_value": 98.92,
+      "pnl_pct": -1.08,
+      "pnl_usd": -1.08,
       "trigger_reason": "RSI 1D (23.0)"
     },
     {
@@ -40933,10 +40933,10 @@
       "buy_price": 8.77,
       "invested": 100.0,
       "shares": 11.4025,
-      "current_price": 9.03,
-      "current_value": 102.96,
-      "pnl_pct": 2.96,
-      "pnl_usd": 2.96,
+      "current_price": 9.02,
+      "current_value": 102.85,
+      "pnl_pct": 2.85,
+      "pnl_usd": 2.85,
       "trigger_reason": "RSI 1D (29.3)"
     },
     {
@@ -40947,10 +40947,10 @@
       "buy_price": 40.43,
       "invested": 100.0,
       "shares": 2.4734,
-      "current_price": 43.74,
-      "current_value": 108.19,
-      "pnl_pct": 8.19,
-      "pnl_usd": 8.19,
+      "current_price": 43.93,
+      "current_value": 108.66,
+      "pnl_pct": 8.66,
+      "pnl_usd": 8.66,
       "trigger_reason": "RSI 1D (20.8)"
     },
     {
@@ -41619,10 +41619,10 @@
       "buy_price": 60326.07,
       "invested": 100.0,
       "shares": 0.0017,
-      "current_price": 59254.17,
-      "current_value": 100.73,
-      "pnl_pct": 0.73,
-      "pnl_usd": 0.73,
+      "current_price": 59177.13,
+      "current_value": 100.6,
+      "pnl_pct": 0.6,
+      "pnl_usd": 0.6,
       "trigger_reason": "RSI 1WK (29.3)"
     },
     {
@@ -41633,10 +41633,10 @@
       "buy_price": 1689.2,
       "invested": 100.0,
       "shares": 0.0592,
-      "current_price": 1643.76,
-      "current_value": 97.31,
-      "pnl_pct": -2.69,
-      "pnl_usd": -2.69,
+      "current_price": 1640.17,
+      "current_value": 97.1,
+      "pnl_pct": -2.9,
+      "pnl_usd": -2.9,
       "trigger_reason": "RSI 1WK (23.6)"
     },
     {
@@ -41647,10 +41647,10 @@
       "buy_price": 553.38,
       "invested": 100.0,
       "shares": 0.1807,
-      "current_price": 549.7,
-      "current_value": 99.33,
-      "pnl_pct": -0.67,
-      "pnl_usd": -0.67,
+      "current_price": 550.86,
+      "current_value": 99.54,
+      "pnl_pct": -0.46,
+      "pnl_usd": -0.46,
       "trigger_reason": "RSI 1D (20.9)"
     },
     {
@@ -42291,10 +42291,10 @@
       "buy_price": 6.63,
       "invested": 100.0,
       "shares": 15.083,
-      "current_price": 6.43,
-      "current_value": 96.98,
-      "pnl_pct": -3.02,
-      "pnl_usd": -3.02,
+      "current_price": 6.44,
+      "current_value": 97.13,
+      "pnl_pct": -2.87,
+      "pnl_usd": -2.87,
       "trigger_reason": "RSI 1D (21.5)"
     },
     {
@@ -42403,10 +42403,10 @@
       "buy_price": 61430.79,
       "invested": 100.0,
       "shares": 0.0016,
-      "current_price": 59254.17,
-      "current_value": 94.81,
-      "pnl_pct": -5.19,
-      "pnl_usd": -5.19,
+      "current_price": 59177.13,
+      "current_value": 94.68,
+      "pnl_pct": -5.32,
+      "pnl_usd": -5.32,
       "trigger_reason": "RSI 1D (25.9)"
     },
     {
@@ -42417,10 +42417,10 @@
       "buy_price": 1725.23,
       "invested": 100.0,
       "shares": 0.058,
-      "current_price": 1643.76,
-      "current_value": 95.34,
-      "pnl_pct": -4.66,
-      "pnl_usd": -4.66,
+      "current_price": 1640.17,
+      "current_value": 95.13,
+      "pnl_pct": -4.87,
+      "pnl_usd": -4.87,
       "trigger_reason": "RSI 1WK (24.3)"
     },
     {
@@ -42431,10 +42431,10 @@
       "buy_price": 562.2,
       "invested": 100.0,
       "shares": 0.1779,
-      "current_price": 549.7,
-      "current_value": 97.79,
-      "pnl_pct": -2.21,
-      "pnl_usd": -2.21,
+      "current_price": 550.86,
+      "current_value": 98.0,
+      "pnl_pct": -2.0,
+      "pnl_usd": -2.0,
       "trigger_reason": "RSI 1D (26.7)"
     },
     {
@@ -42851,10 +42851,10 @@
       "buy_price": 6.72,
       "invested": 100.0,
       "shares": 14.881,
-      "current_price": 6.43,
-      "current_value": 95.68,
-      "pnl_pct": -4.32,
-      "pnl_usd": -4.32,
+      "current_price": 6.44,
+      "current_value": 95.83,
+      "pnl_pct": -4.17,
+      "pnl_usd": -4.17,
       "trigger_reason": "RSI 1D (24.8)"
     },
     {
@@ -42963,10 +42963,10 @@
       "buy_price": 59915.6,
       "invested": 100.0,
       "shares": 0.0017,
-      "current_price": 59254.17,
-      "current_value": 100.73,
-      "pnl_pct": 0.73,
-      "pnl_usd": 0.73,
+      "current_price": 59177.13,
+      "current_value": 100.6,
+      "pnl_pct": 0.6,
+      "pnl_usd": 0.6,
       "trigger_reason": "RSI 1WK (29.0)"
     },
     {
@@ -42977,10 +42977,10 @@
       "buy_price": 1663.0,
       "invested": 100.0,
       "shares": 0.0601,
-      "current_price": 1643.76,
-      "current_value": 98.79,
-      "pnl_pct": -1.21,
-      "pnl_usd": -1.21,
+      "current_price": 1640.17,
+      "current_value": 98.57,
+      "pnl_pct": -1.43,
+      "pnl_usd": -1.43,
       "trigger_reason": "RSI 1WK (23.2)"
     },
     {
@@ -42991,10 +42991,10 @@
       "buy_price": 554.5,
       "invested": 100.0,
       "shares": 0.1803,
-      "current_price": 549.7,
-      "current_value": 99.11,
-      "pnl_pct": -0.89,
-      "pnl_usd": -0.89,
+      "current_price": 550.86,
+      "current_value": 99.32,
+      "pnl_pct": -0.68,
+      "pnl_usd": -0.68,
       "trigger_reason": "RSI 1D (27.7)"
     },
     {
@@ -43243,10 +43243,10 @@
       "buy_price": 6.61,
       "invested": 100.0,
       "shares": 15.1286,
-      "current_price": 6.43,
-      "current_value": 97.28,
-      "pnl_pct": -2.72,
-      "pnl_usd": -2.72,
+      "current_price": 6.44,
+      "current_value": 97.43,
+      "pnl_pct": -2.57,
+      "pnl_usd": -2.57,
       "trigger_reason": "RSI 1D (23.9)"
     },
     {
@@ -43313,11 +43313,347 @@
       "buy_price": 9.16,
       "invested": 100.0,
       "shares": 10.917,
-      "current_price": 9.03,
-      "current_value": 98.58,
-      "pnl_pct": -1.42,
-      "pnl_usd": -1.42,
+      "current_price": 9.02,
+      "current_value": 98.47,
+      "pnl_pct": -1.53,
+      "pnl_usd": -1.53,
       "trigger_reason": "RSI 1H (29.2)"
+    },
+    {
+      "id": "dca_googl_20261129015543",
+      "ticker": "GOOGL",
+      "name": "Alphabet Inc. (Google)",
+      "buy_date": "2026-11-29 01:55",
+      "buy_price": 274.96,
+      "invested": 100.0,
+      "shares": 0.3637,
+      "current_price": 274.96,
+      "current_value": 100.0,
+      "pnl_pct": 0.0,
+      "pnl_usd": 0.0,
+      "trigger_reason": "RSI 1WK (28.6)"
+    },
+    {
+      "id": "dca_nflx_20261129015549",
+      "ticker": "NFLX",
+      "name": "Netflix, Inc.",
+      "buy_date": "2026-11-29 01:55",
+      "buy_price": 60.93,
+      "invested": 100.0,
+      "shares": 1.6412,
+      "current_price": 60.93,
+      "current_value": 100.0,
+      "pnl_pct": 0.0,
+      "pnl_usd": 0.0,
+      "trigger_reason": "RSI 1WK (27.2)"
+    },
+    {
+      "id": "dca_btc-usd_20261129015559",
+      "ticker": "BTC-USD",
+      "name": "Bitcoin Spot",
+      "buy_date": "2026-11-29 01:55",
+      "buy_price": 59177.13,
+      "invested": 100.0,
+      "shares": 0.0017,
+      "current_price": 59177.13,
+      "current_value": 100.6,
+      "pnl_pct": 0.6,
+      "pnl_usd": 0.6,
+      "trigger_reason": "RSI 1WK (28.5)"
+    },
+    {
+      "id": "dca_eth-usd_20261129015600",
+      "ticker": "ETH-USD",
+      "name": "Ethereum Spot",
+      "buy_date": "2026-11-29 01:56",
+      "buy_price": 1640.17,
+      "invested": 100.0,
+      "shares": 0.061,
+      "current_price": 1640.17,
+      "current_value": 100.05,
+      "pnl_pct": 0.05,
+      "pnl_usd": 0.05,
+      "trigger_reason": "RSI 1WK (22.8)"
+    },
+    {
+      "id": "dca_gc_f_20261129015603",
+      "ticker": "GC=F",
+      "name": "Oro (Gold Futures)",
+      "buy_date": "2026-11-29 01:56",
+      "buy_price": 3639.6,
+      "invested": 100.0,
+      "shares": 0.0275,
+      "current_price": 3639.6,
+      "current_value": 100.09,
+      "pnl_pct": 0.09,
+      "pnl_usd": 0.09,
+      "trigger_reason": "RSI 1WK (22.0)"
+    },
+    {
+      "id": "dca_si_f_20261129015603",
+      "ticker": "SI=F",
+      "name": "Argento (Silver Futures)",
+      "buy_date": "2026-11-29 01:56",
+      "buy_price": 43.17,
+      "invested": 100.0,
+      "shares": 2.3164,
+      "current_price": 43.17,
+      "current_value": 100.0,
+      "pnl_pct": 0.0,
+      "pnl_usd": 0.0,
+      "trigger_reason": "RSI 1WK (19.3)"
+    },
+    {
+      "id": "dca_intu_20261129015614",
+      "ticker": "INTU",
+      "name": "Intuit Inc.",
+      "buy_date": "2026-11-29 01:56",
+      "buy_price": 271.94,
+      "invested": 100.0,
+      "shares": 0.3677,
+      "current_price": 271.94,
+      "current_value": 99.99,
+      "pnl_pct": -0.01,
+      "pnl_usd": -0.01,
+      "trigger_reason": "RSI 1D (17.7)"
+    },
+    {
+      "id": "dca_bac_20261129015619",
+      "ticker": "BAC",
+      "name": "Bank of America",
+      "buy_date": "2026-11-29 01:56",
+      "buy_price": 49.07,
+      "invested": 100.0,
+      "shares": 2.0379,
+      "current_price": 49.07,
+      "current_value": 100.0,
+      "pnl_pct": 0.0,
+      "pnl_usd": 0.0,
+      "trigger_reason": "RSI 1WK (23.6)"
+    },
+    {
+      "id": "dca_gs_20261129015620",
+      "ticker": "GS",
+      "name": "Goldman Sachs",
+      "buy_date": "2026-11-29 01:56",
+      "buy_price": 812.87,
+      "invested": 100.0,
+      "shares": 0.123,
+      "current_price": 812.87,
+      "current_value": 99.98,
+      "pnl_pct": -0.02,
+      "pnl_usd": -0.02,
+      "trigger_reason": "RSI 1WK (23.9)"
+    },
+    {
+      "id": "dca_ms_20261129015621",
+      "ticker": "MS",
+      "name": "Morgan Stanley",
+      "buy_date": "2026-11-29 01:56",
+      "buy_price": 170.88,
+      "invested": 100.0,
+      "shares": 0.5852,
+      "current_price": 170.88,
+      "current_value": 100.0,
+      "pnl_pct": 0.0,
+      "pnl_usd": 0.0,
+      "trigger_reason": "RSI 1WK (26.6)"
+    },
+    {
+      "id": "dca_abbv_20261129015626",
+      "ticker": "ABBV",
+      "name": "AbbVie Inc.",
+      "buy_date": "2026-11-29 01:56",
+      "buy_price": 291.88,
+      "invested": 100.0,
+      "shares": 0.3426,
+      "current_price": 291.88,
+      "current_value": 100.0,
+      "pnl_pct": 0.0,
+      "pnl_usd": 0.0,
+      "trigger_reason": "RSI 1H (24.1)"
+    },
+    {
+      "id": "dca_bkng_20261129015639",
+      "ticker": "BKNG",
+      "name": "Booking Holdings",
+      "buy_date": "2026-11-29 01:56",
+      "buy_price": 150.39,
+      "invested": 100.0,
+      "shares": 0.6649,
+      "current_price": 150.39,
+      "current_value": 99.99,
+      "pnl_pct": -0.01,
+      "pnl_usd": -0.01,
+      "trigger_reason": "RSI 1WK (21.7)"
+    },
+    {
+      "id": "dca_cat_20261129015640",
+      "ticker": "CAT",
+      "name": "Caterpillar Inc.",
+      "buy_date": "2026-11-29 01:56",
+      "buy_price": 561.74,
+      "invested": 100.0,
+      "shares": 0.178,
+      "current_price": 561.74,
+      "current_value": 99.99,
+      "pnl_pct": -0.01,
+      "pnl_usd": -0.01,
+      "trigger_reason": "RSI 1WK (26.4)"
+    },
+    {
+      "id": "dca_ba_20261129015641",
+      "ticker": "BA",
+      "name": "The Boeing Company",
+      "buy_date": "2026-11-29 01:56",
+      "buy_price": 167.24,
+      "invested": 100.0,
+      "shares": 0.5979,
+      "current_price": 167.24,
+      "current_value": 99.99,
+      "pnl_pct": -0.01,
+      "pnl_usd": -0.01,
+      "trigger_reason": "RSI 1WK (20.0)"
+    },
+    {
+      "id": "dca_monc_mi_20261129015656",
+      "ticker": "MONC.MI",
+      "name": "Moncler",
+      "buy_date": "2026-11-29 01:56",
+      "buy_price": 40.37,
+      "invested": 100.0,
+      "shares": 2.4771,
+      "current_price": 40.37,
+      "current_value": 100.0,
+      "pnl_pct": 0.0,
+      "pnl_usd": 0.0,
+      "trigger_reason": "RSI 1WK (29.0)"
+    },
+    {
+      "id": "dca_mbg_de_20261129015708",
+      "ticker": "MBG.DE",
+      "name": "Mercedes-Benz Group",
+      "buy_date": "2026-11-29 01:57",
+      "buy_price": 38.95,
+      "invested": 100.0,
+      "shares": 2.5674,
+      "current_price": 38.95,
+      "current_value": 100.0,
+      "pnl_pct": 0.0,
+      "pnl_usd": 0.0,
+      "trigger_reason": "RSI 1D (27.0)"
+    },
+    {
+      "id": "dca_sgld_mi_20261129015723",
+      "ticker": "SGLD.MI",
+      "name": "Invesco Physical Gold ETC",
+      "buy_date": "2026-11-29 01:57",
+      "buy_price": 318.86,
+      "invested": 100.0,
+      "shares": 0.3136,
+      "current_price": 318.86,
+      "current_value": 99.99,
+      "pnl_pct": -0.01,
+      "pnl_usd": -0.01,
+      "trigger_reason": "RSI 1WK (25.5)"
+    },
+    {
+      "id": "dca_ura_20261129015738",
+      "ticker": "URA",
+      "name": "Global X Uranium ETF",
+      "buy_date": "2026-11-29 01:57",
+      "buy_price": 29.17,
+      "invested": 100.0,
+      "shares": 3.4282,
+      "current_price": 29.17,
+      "current_value": 100.0,
+      "pnl_pct": 0.0,
+      "pnl_usd": 0.0,
+      "trigger_reason": "RSI 1WK (12.7)"
+    },
+    {
+      "id": "dca_xrp-usd_20261129015749",
+      "ticker": "XRP-USD",
+      "name": "XRP",
+      "buy_date": "2026-11-29 01:57",
+      "buy_price": 0.94,
+      "invested": 100.0,
+      "shares": 106.383,
+      "current_price": 0.94,
+      "current_value": 100.0,
+      "pnl_pct": 0.0,
+      "pnl_usd": 0.0,
+      "trigger_reason": "RSI 1WK (23.1)"
+    },
+    {
+      "id": "dca_doge-usd_20261129015750",
+      "ticker": "DOGE-USD",
+      "name": "Dogecoin",
+      "buy_date": "2026-11-29 01:57",
+      "buy_price": 0.06,
+      "invested": 100.0,
+      "shares": 1666.6667,
+      "current_price": 0.06,
+      "current_value": 100.0,
+      "pnl_pct": 0.0,
+      "pnl_usd": 0.0,
+      "trigger_reason": "RSI 1WK (28.5)"
+    },
+    {
+      "id": "dca_ng_f_20261129015755",
+      "ticker": "NG=F",
+      "name": "Gas Naturale (Futures)",
+      "buy_date": "2026-11-29 01:57",
+      "buy_price": 3.49,
+      "invested": 100.0,
+      "shares": 28.6533,
+      "current_price": 3.49,
+      "current_value": 100.0,
+      "pnl_pct": 0.0,
+      "pnl_usd": 0.0,
+      "trigger_reason": "RSI 1H (15.5)"
+    },
+    {
+      "id": "dca_hg_f_20261129015756",
+      "ticker": "HG=F",
+      "name": "Rame (Futures)",
+      "buy_date": "2026-11-29 01:57",
+      "buy_price": 5.52,
+      "invested": 100.0,
+      "shares": 18.1159,
+      "current_price": 5.52,
+      "current_value": 100.0,
+      "pnl_pct": 0.0,
+      "pnl_usd": 0.0,
+      "trigger_reason": "RSI 1WK (26.1)"
+    },
+    {
+      "id": "dca_pl_f_20261129015757",
+      "ticker": "PL=F",
+      "name": "Platino (Futures)",
+      "buy_date": "2026-11-29 01:57",
+      "buy_price": 1313.9,
+      "invested": 100.0,
+      "shares": 0.0761,
+      "current_price": 1313.9,
+      "current_value": 99.99,
+      "pnl_pct": -0.01,
+      "pnl_usd": -0.01,
+      "trigger_reason": "RSI 1WK (15.8)"
+    },
+    {
+      "id": "dca_kc_f_20261129015758",
+      "ticker": "KC=F",
+      "name": "Caff\u00e8 (Futures)",
+      "buy_date": "2026-11-29 01:57",
+      "buy_price": 280.85,
+      "invested": 100.0,
+      "shares": 0.3561,
+      "current_price": 280.85,
+      "current_value": 100.01,
+      "pnl_pct": 0.01,
+      "pnl_usd": 0.01,
+      "trigger_reason": "RSI 1WK (19.9)"
     }
   ],
   "earnings_calendar": [
@@ -44293,17 +44629,17 @@
     "rsi_level": 30,
     "alert_threshold": 70,
     "overall": {
-      "n": 5601,
+      "n": 5599,
       "win_rate": 55.8,
-      "avg_ret": 1.56
+      "avg_ret": 1.55
     },
     "trend_up": {
-      "n": 1905,
+      "n": 1904,
       "win_rate": 60.0,
       "avg_ret": 1.91
     },
     "trend_down": {
-      "n": 2583,
+      "n": 2582,
       "win_rate": 58.9,
       "avg_ret": 2.62
     }
